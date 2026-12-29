@@ -1,0 +1,1171 @@
+/* =========================================================
+   TEXORA 2050 — INTELLIGENT ECOSYSTEM
+   PAGE SPECIFIC DESIGN
+   Shared Header / Footer / HUD handled by global CSS
+========================================================= */
+
+
+/* =========================================================
+   01. ECOSYSTEM VARIABLES
+========================================================= */
+
+.ecosystem-page {
+    --eco-white: #ffffff;
+    --eco-pearl: #FAF9FF;
+    --eco-cream: #F5F0E9;
+
+    --eco-plum: #39294F;
+    --eco-purple: #8063B5;
+    --eco-lavender: #EDE7FA;
+    --eco-gold: #C6A66D;
+    --eco-rose: #D8A9C1;
+
+    --eco-text: #332B40;
+    --eco-muted: #81778D;
+
+    --eco-border: rgba(128, 99, 181, .22);
+    --eco-glass: rgba(255, 255, 255, .78);
+
+    color: var(--eco-text);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.ecosystem-page *,
+.ecosystem-page *::before,
+.ecosystem-page *::after {
+    box-sizing: border-box;
+}
+
+.ecosystem-page a {
+    text-decoration: none;
+}
+
+.ecosystem-page button {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   02. HERO SECTION
+========================================================= */
+
+.ecosystem-page .eco-hero {
+    min-height: 570px;
+    padding: 105px 20px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.ecosystem-page .eco-hero::before {
+    content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(198, 166, 109, .10),
+        rgba(128, 99, 181, .07) 45%,
+        transparent 72%
+    );
+    filter: blur(12px);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.ecosystem-page .hero-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 11px 19px;
+    border: 1px solid var(--eco-border);
+    border-radius: 40px;
+    background: rgba(255, 255, 255, .78);
+    backdrop-filter: blur(15px);
+    color: var(--eco-purple);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    box-shadow: 0 5px 25px rgba(57, 41, 79, .05);
+}
+
+.ecosystem-page .live-dot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #39bd88;
+    box-shadow: 0 0 12px rgba(57, 189, 136, .8);
+    animation: ecoPulse 1.8s infinite;
+}
+
+@keyframes ecoPulse {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(57, 189, 136, .5);
+    }
+
+    50% {
+        box-shadow: 0 0 17px rgba(57, 189, 136, .9);
+    }
+}
+
+.ecosystem-page .hero-year {
+    padding-left: 12px;
+    border-left: 1px solid var(--eco-border);
+    color: var(--eco-gold);
+}
+
+.ecosystem-page .eco-hero h1 {
+    max-width: 1000px;
+    margin: 34px auto 22px;
+    color: var(--eco-plum);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+}
+
+.ecosystem-page .eco-hero h1 span,
+.ecosystem-page .section-heading h2 span,
+.ecosystem-page .technology-content h2 span,
+.ecosystem-page .eco-cta h2 span {
+    display: block;
+    background: linear-gradient(
+        100deg,
+        var(--eco-purple),
+        #AD91D5,
+        var(--eco-gold)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.ecosystem-page .hero-description {
+    max-width: 670px;
+    margin: 0 auto;
+    color: var(--eco-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   03. HERO BUTTONS
+========================================================= */
+
+.ecosystem-page .hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
+
+.ecosystem-page .primary-button,
+.ecosystem-page .secondary-button {
+    min-height: 49px;
+    padding: 14px 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s ease;
+}
+
+.ecosystem-page .primary-button {
+    color: white;
+    background: linear-gradient(
+        120deg,
+        var(--eco-plum),
+        var(--eco-purple)
+    );
+    border: 1px solid transparent;
+    box-shadow: 0 10px 28px rgba(128, 99, 181, .23);
+}
+
+.ecosystem-page .primary-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(128, 99, 181, .32);
+}
+
+.ecosystem-page .secondary-button {
+    color: var(--eco-plum);
+    background: rgba(255, 255, 255, .8);
+    border: 1px solid var(--eco-border);
+}
+
+.ecosystem-page .secondary-button:hover {
+    transform: translateY(-4px);
+    color: var(--eco-purple);
+    border-color: var(--eco-purple);
+    box-shadow: 0 10px 25px rgba(57, 41, 79, .07);
+}
+
+
+/* =========================================================
+   04. SYSTEM INDICATORS
+========================================================= */
+
+.ecosystem-page .system-indicators {
+    width: min(650px, 100%);
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+    margin: 65px auto 0;
+}
+
+.ecosystem-page .system-indicators > div {
+    min-width: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.ecosystem-page .indicator-number {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: var(--eco-purple);
+}
+
+.ecosystem-page .indicator-label {
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--eco-muted);
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   05. COMMON SECTION HEADINGS
+========================================================= */
+
+.ecosystem-page .eco-worlds,
+.ecosystem-page .workflow-section {
+    padding: 90px 7%;
+    position: relative;
+    z-index: 1;
+}
+
+.ecosystem-page .section-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.ecosystem-page .section-eyebrow {
+    display: inline-block;
+    color: var(--eco-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.ecosystem-page .section-heading h2,
+.ecosystem-page .technology-content h2,
+.ecosystem-page .eco-cta h2 {
+    margin: 17px 0;
+    color: var(--eco-plum);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(32px, 4vw, 49px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+}
+
+.ecosystem-page .section-heading p {
+    color: var(--eco-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   06. INTELLIGENT WORLDS
+========================================================= */
+
+.ecosystem-page .world-grid {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.ecosystem-page .world-card {
+    min-width: 0;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+
+    background: var(--eco-glass);
+    backdrop-filter: blur(18px);
+
+    border: 1px solid var(--eco-border);
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 40px rgba(57, 41, 79, .055),
+        inset 0 1px 0 rgba(255, 255, 255, .9);
+
+    transition: transform .35s ease, box-shadow .35s ease,
+                border-color .35s ease;
+}
+
+.ecosystem-page .world-card::before {
+    content: "";
+    width: 210px;
+    height: 210px;
+    position: absolute;
+    top: -115px;
+    right: -110px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(198, 166, 109, .17),
+        rgba(128, 99, 181, .08),
+        transparent 70%
+    );
+    transition: .5s ease;
+    pointer-events: none;
+}
+
+.ecosystem-page .world-card::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--eco-purple),
+        var(--eco-gold),
+        transparent
+    );
+    opacity: .65;
+}
+
+.ecosystem-page .world-card:hover {
+    transform: translateY(-9px);
+    border-color: rgba(128, 99, 181, .48);
+    box-shadow: 0 24px 55px rgba(57, 41, 79, .12);
+}
+
+.ecosystem-page .world-card:hover::before {
+    transform: scale(1.5);
+}
+
+.ecosystem-page .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.ecosystem-page .world-number {
+    color: var(--eco-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.ecosystem-page .world-status {
+    padding: 7px 12px;
+    border-radius: 30px;
+    background: #E8FFF3;
+    color: #26966B;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.ecosystem-page .world-status.upcoming {
+    background: #FFF5E6;
+    color: #B68B42;
+}
+
+.ecosystem-page .world-icon {
+    width: 68px;
+    height: 68px;
+    margin: 28px 0 20px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 18px;
+    border: 1px solid var(--eco-border);
+
+    background: linear-gradient(
+        135deg,
+        var(--eco-lavender),
+        #ffffff
+    );
+
+    color: var(--eco-purple);
+    font-size: 26px;
+
+    box-shadow: 0 9px 25px rgba(128, 99, 181, .12);
+    transition: .35s ease;
+}
+
+.ecosystem-page .world-card:hover .world-icon {
+    transform: rotate(-6deg) scale(1.07);
+    box-shadow: 0 12px 30px rgba(128, 99, 181, .2);
+}
+
+.ecosystem-page .world-card h3 {
+    margin-bottom: 8px;
+    color: var(--eco-plum);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.ecosystem-page .world-subtitle {
+    margin-bottom: 15px;
+    color: var(--eco-gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.ecosystem-page .world-description {
+    min-height: 65px;
+    color: var(--eco-muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.ecosystem-page .world-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 24px 0;
+}
+
+.ecosystem-page .world-features span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #70647C;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.ecosystem-page .world-features i {
+    color: #45A77F;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   07. WORLD CARD BUTTONS
+========================================================= */
+
+.ecosystem-page .world-button {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        120deg,
+        var(--eco-plum),
+        var(--eco-purple)
+    );
+
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.ecosystem-page .world-button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(128, 99, 181, .24);
+    filter: brightness(1.08);
+}
+
+.ecosystem-page .world-button:disabled,
+.ecosystem-page .upcoming-button {
+    background: #EEEAF3;
+    color: #82788D;
+    border-color: #E2DAEA;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   08. TECHNOLOGY SECTION
+========================================================= */
+
+.ecosystem-page .technology-section {
+    padding: 100px 9%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 65px;
+
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        120deg,
+        rgba(237, 231, 250, .94),
+        rgba(250, 249, 255, .96) 55%,
+        rgba(245, 240, 233, .94)
+    );
+
+    border-top: 1px solid var(--eco-border);
+    border-bottom: 1px solid var(--eco-border);
+}
+
+.ecosystem-page .technology-section::before {
+    content: "";
+    width: 450px;
+    height: 450px;
+    position: absolute;
+    right: -200px;
+    top: -200px;
+    border: 1px solid rgba(128, 99, 181, .12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 35px rgba(128, 99, 181, .025),
+        0 0 0 75px rgba(128, 99, 181, .025);
+    pointer-events: none;
+}
+
+.ecosystem-page .technology-content {
+    position: relative;
+    z-index: 2;
+}
+
+.ecosystem-page .technology-content h2 {
+    font-size: clamp(32px, 4vw, 47px);
+}
+
+.ecosystem-page .technology-content > p {
+    max-width: 510px;
+    color: var(--eco-muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.ecosystem-page .technology-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 17px;
+    margin-top: 32px;
+}
+
+.ecosystem-page .technology-list div {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--eco-plum);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.ecosystem-page .technology-list i {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 10px;
+    background: white;
+    border: 1px solid var(--eco-border);
+
+    color: var(--eco-purple);
+    font-size: 15px;
+
+    box-shadow: 0 5px 15px rgba(57, 41, 79, .05);
+}
+
+
+/* =========================================================
+   09. TECHNOLOGY ORBIT VISUAL
+========================================================= */
+
+.ecosystem-page .technology-visual {
+    min-height: 430px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+}
+
+.ecosystem-page .technology-visual::before {
+    content: "";
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(128, 99, 181, .13),
+        transparent 70%
+    );
+    filter: blur(15px);
+}
+
+.ecosystem-page .tech-orbit {
+    position: absolute;
+    border: 1px dashed rgba(128, 99, 181, .42);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.ecosystem-page .orbit-a {
+    width: 280px;
+    height: 280px;
+    animation: ecoRotate 25s linear infinite;
+}
+
+.ecosystem-page .orbit-b {
+    width: 370px;
+    height: 370px;
+    border-color: rgba(198, 166, 109, .48);
+    animation: ecoRotate 35s linear infinite reverse;
+}
+
+@keyframes ecoRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.ecosystem-page .tech-center {
+    width: 155px;
+    height: 155px;
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    border: 1px solid rgba(128, 99, 181, .35);
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #EEE5FC
+    );
+
+    box-shadow:
+        0 0 35px rgba(128, 99, 181, .16),
+        inset 0 0 20px rgba(255, 255, 255, .9);
+}
+
+.ecosystem-page .tech-center span {
+    color: var(--eco-purple);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.ecosystem-page .tech-center strong {
+    color: var(--eco-plum);
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.ecosystem-page .tech-center small {
+    margin-top: 5px;
+    color: var(--eco-gold);
+    font-size: 7px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ecosystem-page .tech-node {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    z-index: 3;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid var(--eco-border);
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .96);
+    color: var(--eco-purple);
+
+    font-size: 17px;
+
+    box-shadow: 0 8px 24px rgba(57, 41, 79, .13);
+    transition: .3s ease;
+}
+
+.ecosystem-page .tech-node:hover {
+    transform: scale(1.15);
+    color: var(--eco-gold);
+    box-shadow: 0 10px 30px rgba(128, 99, 181, .2);
+}
+
+.ecosystem-page .node-customer {
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.ecosystem-page .node-customer:hover {
+    transform: translateX(-50%) scale(1.15);
+}
+
+.ecosystem-page .node-shop {
+    right: 3%;
+    top: 46%;
+}
+
+.ecosystem-page .node-tailor {
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.ecosystem-page .node-tailor:hover {
+    transform: translateX(-50%) scale(1.15);
+}
+
+.ecosystem-page .node-admin {
+    left: 3%;
+    top: 46%;
+}
+
+
+/* =========================================================
+   10. WORKFLOW SECTION
+========================================================= */
+
+.ecosystem-page .workflow-section {
+    background: rgba(255, 255, 255, .25);
+}
+
+.ecosystem-page .workflow-track {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ecosystem-page .workflow-step {
+    min-width: 115px;
+    text-align: center;
+    transition: .3s ease;
+}
+
+.ecosystem-page .workflow-step:hover {
+    transform: translateY(-6px);
+}
+
+.ecosystem-page .workflow-icon {
+    width: 66px;
+    height: 66px;
+    margin: 0 auto 13px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid var(--eco-border);
+    border-radius: 18px;
+
+    background: rgba(255, 255, 255, .88);
+    color: var(--eco-purple);
+
+    font-size: 22px;
+
+    box-shadow: 0 8px 25px rgba(57, 41, 79, .07);
+    transition: .3s ease;
+}
+
+.ecosystem-page .workflow-step:hover .workflow-icon {
+    color: white;
+    background: linear-gradient(
+        135deg,
+        var(--eco-plum),
+        var(--eco-purple)
+    );
+    box-shadow: 0 10px 28px rgba(128, 99, 181, .22);
+}
+
+.ecosystem-page .workflow-step > span {
+    color: var(--eco-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ecosystem-page .workflow-step h4 {
+    margin: 8px 0 5px;
+    color: var(--eco-plum);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ecosystem-page .workflow-step p {
+    color: var(--eco-muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.ecosystem-page .workflow-line {
+    width: 100%;
+    max-width: 75px;
+    height: 2px;
+    flex: 1;
+
+    margin: 0 6px 42px;
+
+    background: linear-gradient(
+        90deg,
+        var(--eco-purple),
+        var(--eco-gold)
+    );
+
+    opacity: .55;
+}
+
+
+/* =========================================================
+   11. CALL TO ACTION
+========================================================= */
+
+.ecosystem-page .eco-cta {
+    margin: 20px 6% 85px;
+    padding: 85px 25px;
+
+    position: relative;
+    overflow: hidden;
+
+    text-align: center;
+
+    border: 1px solid var(--eco-border);
+    border-radius: 25px;
+
+    background: linear-gradient(
+        115deg,
+        rgba(237, 231, 250, .95),
+        rgba(255, 255, 255, .97),
+        rgba(245, 240, 233, .95)
+    );
+
+    box-shadow: 0 15px 45px rgba(57, 41, 79, .05);
+}
+
+.ecosystem-page .eco-cta::before,
+.ecosystem-page .eco-cta::after {
+    content: "";
+    width: 220px;
+    height: 220px;
+    position: absolute;
+    border: 1px solid rgba(128, 99, 181, .13);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.ecosystem-page .eco-cta::before {
+    top: -145px;
+    left: -90px;
+    box-shadow: 0 0 0 25px rgba(128, 99, 181, .025);
+}
+
+.ecosystem-page .eco-cta::after {
+    right: -100px;
+    bottom: -155px;
+    border-color: rgba(198, 166, 109, .2);
+    box-shadow: 0 0 0 25px rgba(198, 166, 109, .025);
+}
+
+.ecosystem-page .eco-cta h2 {
+    max-width: 750px;
+    margin: 15px auto;
+    position: relative;
+    z-index: 1;
+}
+
+.ecosystem-page .eco-cta p {
+    max-width: 600px;
+    margin: 0 auto 28px;
+    position: relative;
+    z-index: 1;
+    color: var(--eco-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.ecosystem-page .eco-cta .primary-button {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================================
+   12. RESPONSIVE — TABLETS
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .ecosystem-page .technology-section {
+        padding: 80px 6%;
+        gap: 35px;
+    }
+
+    .ecosystem-page .eco-worlds,
+    .ecosystem-page .workflow-section {
+        padding: 75px 5%;
+    }
+
+    .ecosystem-page .world-card {
+        padding: 25px;
+    }
+
+    .ecosystem-page .workflow-line {
+        max-width: 45px;
+    }
+
+}
+
+
+/* =========================================================
+   13. RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .ecosystem-page .eco-hero {
+        min-height: auto;
+        padding: 75px 20px 65px;
+    }
+
+    .ecosystem-page .eco-hero h1 {
+        font-size: clamp(37px, 9vw, 53px);
+        letter-spacing: -1.5px;
+    }
+
+    .ecosystem-page .hero-description {
+        font-size: 12px;
+    }
+
+    .ecosystem-page .system-indicators {
+        gap: 28px;
+        margin-top: 48px;
+    }
+
+    .ecosystem-page .indicator-number {
+        font-size: 24px;
+    }
+
+    .ecosystem-page .indicator-label {
+        font-size: 8px;
+    }
+
+    .ecosystem-page .eco-worlds,
+    .ecosystem-page .workflow-section {
+        padding: 65px 6%;
+    }
+
+    .ecosystem-page .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .ecosystem-page .world-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .ecosystem-page .technology-section {
+        grid-template-columns: 1fr;
+        padding: 70px 7%;
+        gap: 25px;
+    }
+
+    .ecosystem-page .technology-visual {
+        min-height: 390px;
+    }
+
+    .ecosystem-page .workflow-track {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .ecosystem-page .workflow-step {
+        min-width: auto;
+    }
+
+    .ecosystem-page .workflow-line {
+        width: 2px;
+        height: 25px;
+        max-width: none;
+        flex: none;
+        margin: 0;
+    }
+
+    .ecosystem-page .eco-cta {
+        margin: 10px 5% 60px;
+        padding: 65px 20px;
+    }
+
+}
+
+
+/* =========================================================
+   14. SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .ecosystem-page .hero-label {
+        gap: 6px;
+        padding: 9px 12px;
+        font-size: 8px;
+        letter-spacing: .8px;
+    }
+
+    .ecosystem-page .eco-hero h1 {
+        font-size: 36px;
+    }
+
+    .ecosystem-page .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .ecosystem-page .hero-buttons a {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .ecosystem-page .system-indicators {
+        gap: 15px;
+    }
+
+    .ecosystem-page .indicator-number {
+        font-size: 21px;
+    }
+
+    .ecosystem-page .world-card {
+        padding: 22px;
+    }
+
+    .ecosystem-page .world-card h3 {
+        font-size: 21px;
+    }
+
+    .ecosystem-page .world-features {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+
+    .ecosystem-page .technology-list {
+        grid-template-columns: 1fr;
+    }
+
+    .ecosystem-page .technology-visual {
+        min-height: 320px;
+        transform: scale(.88);
+    }
+
+    .ecosystem-page .orbit-a {
+        width: 240px;
+        height: 240px;
+    }
+
+    .ecosystem-page .orbit-b {
+        width: 310px;
+        height: 310px;
+    }
+
+    .ecosystem-page .eco-cta h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =========================================================
+   15. ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ecosystem-page *,
+    .ecosystem-page *::before,
+    .ecosystem-page *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+
+}
+/* ECOSYSTEM JAVASCRIPT ANIMATIONS */
+
+.ecosystem-page .eco-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.ecosystem-page .eco-reveal.eco-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ecosystem-page .workflow-step.workflow-active .workflow-icon {
+    color: white;
+    background: linear-gradient(135deg, #39294F, #8063B5);
+    transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ecosystem-page .eco-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

@@ -1,0 +1,1743 @@
+/* =========================================================
+   TEXORA 2050 — FUTURISTIC FABRIC MARKETPLACE
+   HOME PAGE DESIGN SYSTEM INTEGRATION
+   HUD SHOWROOM + DYNAMIC FABRIC ENVIRONMENTS
+========================================================= */
+
+
+/* =========================================================
+   01. MARKETPLACE VARIABLES
+========================================================= */
+
+:root {
+    --market-white: #FFFFFF;
+    --market-pearl: #FAF9FF;
+    --market-cream: #F5F0E9;
+
+    --market-plum: #39294F;
+    --market-plum-light: #8063B5;
+
+    --market-gold: #C6A66D;
+    --market-gold-light: #E8D8B8;
+
+    --market-lavender: #EDE7FA;
+    --market-lavender-deep: #D7C8EE;
+
+    --market-rose: #D8A9C1;
+
+    --market-text: #332B40;
+    --market-muted: #81778D;
+
+    --market-border: rgba(128, 99, 181, .20);
+    --market-glass: rgba(255, 255, 255, .84);
+
+    --env-primary: #8063B5;
+    --env-secondary: #D7C8EE;
+    --env-glow: rgba(128, 99, 181, .16);
+}
+
+
+/* =========================================================
+   02. DYNAMIC FABRIC ENVIRONMENTS
+========================================================= */
+
+body[data-fabric-environment="all"] {
+    --env-primary: #8063B5;
+    --env-secondary: #D7C8EE;
+    --env-glow: rgba(128, 99, 181, .16);
+}
+
+body[data-fabric-environment="lawn"] {
+    --env-primary: #56866B;
+    --env-secondary: #B8DBA9;
+    --env-glow: rgba(116, 184, 125, .20);
+}
+
+body[data-fabric-environment="silk"] {
+    --env-primary: #98713B;
+    --env-secondary: #E6C78B;
+    --env-glow: rgba(218, 177, 94, .22);
+}
+
+body[data-fabric-environment="chiffon"] {
+    --env-primary: #AA799E;
+    --env-secondary: #E9C9DF;
+    --env-glow: rgba(213, 162, 204, .22);
+}
+
+body[data-fabric-environment="cotton"] {
+    --env-primary: #7896A4;
+    --env-secondary: #D1E2E7;
+    --env-glow: rgba(146, 191, 204, .20);
+}
+
+body[data-fabric-environment="bridal"] {
+    --env-primary: #9C6B46;
+    --env-secondary: #E8C18A;
+    --env-glow: rgba(205, 151, 86, .24);
+}
+
+body[data-fabric-environment="organza"] {
+    --env-primary: #8875B0;
+    --env-secondary: #D8C9F0;
+    --env-glow: rgba(177, 151, 220, .22);
+}
+
+body[data-fabric-environment="velvet"] {
+    --env-primary: #754B70;
+    --env-secondary: #C49AB9;
+    --env-glow: rgba(153, 91, 144, .22);
+}
+
+body[data-fabric-environment="linen"] {
+    --env-primary: #9B8864;
+    --env-secondary: #D8C9A6;
+    --env-glow: rgba(186, 163, 115, .20);
+}
+
+body[data-fabric-environment="khaddar"] {
+    --env-primary: #8C6650;
+    --env-secondary: #D6B79D;
+    --env-glow: rgba(178, 128, 94, .20);
+}
+
+
+/* =========================================================
+   03. MARKETPLACE HERO
+========================================================= */
+
+.market-hero {
+    margin: 35px 5%;
+    min-height: 410px;
+    padding: 65px 6%;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 30px;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 85% 35%,
+            var(--env-glow),
+            transparent 36%
+        ),
+        linear-gradient(
+            120deg,
+            rgba(255, 255, 255, .97),
+            rgba(237, 231, 250, .80)
+        );
+
+    border: 1px solid var(--market-border);
+    border-radius: 22px;
+
+    box-shadow:
+        0 20px 55px rgba(57, 41, 79, .07),
+        inset 0 1px 0 rgba(255, 255, 255, .9);
+
+    transition: background .7s ease;
+}
+
+.market-hero::before {
+    content: "";
+    position: absolute;
+
+    width: 460px;
+    height: 460px;
+
+    top: -135px;
+    right: -130px;
+
+    border-radius: 50%;
+    border: 1px solid var(--env-secondary);
+
+    box-shadow:
+        0 0 0 35px var(--env-glow),
+        0 0 0 75px rgba(128, 99, 181, .035),
+        0 0 70px var(--env-glow);
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+.market-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        100deg,
+        transparent 30%,
+        var(--env-glow),
+        transparent 85%
+    );
+
+    opacity: .35;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.hero-information,
+.hero-interface {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* HERO TEXT */
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 23px;
+    height: 2px;
+    background: var(--env-primary);
+}
+
+.hero-information h1 {
+    color: var(--market-plum);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(36px, 5vw, 65px);
+
+    line-height: 1.12;
+    font-weight: 700;
+
+    margin: 23px 0;
+}
+
+.hero-information h1 span {
+    display: block;
+    color: var(--env-primary);
+}
+
+.hero-information p {
+    max-width: 570px;
+
+    color: var(--market-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* HERO STATISTICS */
+
+.hero-statistics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+
+    margin-top: 35px;
+}
+
+.hero-statistics div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.hero-statistics strong {
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.hero-statistics span {
+    color: var(--market-muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   04. FUTURISTIC HUD INTERFACE
+========================================================= */
+
+.hero-interface {
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 5px 0;
+}
+
+.interface-top,
+.interface-bottom {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    color: var(--market-muted);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.online-dot {
+    color: #419B75;
+}
+
+.interface-orbit {
+    position: relative;
+
+    width: 215px;
+    height: 215px;
+
+    display: grid;
+    place-items: center;
+}
+
+.orbit {
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid var(--env-secondary);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    transform: rotate(30deg) scaleY(.72);
+    border-style: dashed;
+
+    animation: orbitSpin 18s linear infinite;
+}
+
+.orbit-two {
+    transform: rotate(-30deg) scaleY(.72);
+
+    border-color: var(--market-gold);
+
+    animation: orbitSpin 14s linear infinite reverse;
+}
+
+.orbit-three {
+    inset: 25px;
+
+    border: 1px dashed var(--env-primary);
+
+    animation: orbitSpin 22s linear infinite;
+}
+
+.orbit-core {
+    width: 100px;
+    height: 100px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    border-radius: 50%;
+
+    color: var(--env-primary);
+
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        var(--env-secondary)
+    );
+
+    box-shadow:
+        0 0 30px var(--env-glow),
+        0 0 60px var(--env-glow),
+        inset 0 0 15px rgba(255, 255, 255, .8);
+}
+
+.orbit-core i {
+    font-size: 30px;
+}
+
+.orbit-core span {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+@keyframes orbitSpin {
+    from {
+        transform: rotate(0deg) scaleY(.72);
+    }
+
+    to {
+        transform: rotate(360deg) scaleY(.72);
+    }
+}
+
+
+/* =========================================================
+   05. CATEGORY SECTION
+========================================================= */
+
+.fabric-categories {
+    margin: 65px 5%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-bottom: 27px;
+}
+
+.section-heading > div > span {
+    color: var(--market-gold);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    color: var(--market-plum);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(24px, 3vw, 33px);
+    font-weight: 700;
+
+    margin: 9px 0;
+}
+
+.section-heading p {
+    color: var(--market-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* CATEGORY COUNTER */
+
+.category-counter {
+    padding: 13px 18px;
+
+    color: var(--env-primary);
+    background: var(--env-glow);
+
+    border: 1px solid var(--env-secondary);
+    border-radius: 8px;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    transition: .5s;
+}
+
+
+/* =========================================================
+   06. CATEGORY BUTTONS
+========================================================= */
+
+.category-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+}
+
+.filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 13px 19px;
+
+    color: var(--market-plum);
+    background: var(--market-glass);
+
+    border: 1px solid var(--market-border);
+    border-radius: 9px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        color .3s ease,
+        background .3s ease,
+        border-color .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.filter-btn i {
+    color: var(--env-primary);
+    transition: .3s;
+}
+
+.filter-btn:hover {
+    transform: translateY(-3px);
+
+    color: var(--env-primary);
+    border-color: var(--env-primary);
+
+    box-shadow: 0 7px 20px var(--env-glow);
+}
+
+.filter-btn.active {
+    color: #FFFFFF;
+    background: var(--env-primary);
+
+    border-color: var(--env-primary);
+
+    box-shadow:
+        0 8px 24px var(--env-glow),
+        0 0 18px var(--env-glow);
+}
+
+.filter-btn.active i {
+    color: #FFFFFF;
+}
+
+.filter-btn.active:hover {
+    color: #FFFFFF;
+}
+
+
+/* =========================================================
+   07. MARKETPLACE LAYOUT
+========================================================= */
+
+.marketplace-section {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    align-items: start;
+    gap: 27px;
+
+    margin: 75px 5%;
+}
+
+.marketplace-section::before {
+    content: "TEXORA / TEXTILE INTELLIGENCE SYSTEM";
+
+    position: absolute;
+    right: 0;
+    top: -29px;
+
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    opacity: .8;
+}
+
+
+/* =========================================================
+   08. FILTER SIDEBAR
+========================================================= */
+
+.marketplace-sidebar {
+    position: sticky;
+    top: 25px;
+
+    padding: 24px;
+
+    background: var(--market-glass);
+
+    border: 1px solid var(--market-border);
+    border-top: 3px solid var(--env-primary);
+    border-radius: 14px;
+
+    box-shadow:
+        0 12px 35px rgba(57, 41, 79, .06),
+        0 0 22px var(--env-glow);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    transition: border-color .5s, box-shadow .5s;
+}
+
+.sidebar-heading span {
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.sidebar-heading h3 {
+    color: var(--market-plum);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 21px;
+
+    margin-top: 9px;
+}
+
+
+/* FILTER GROUPS */
+
+.filter-group {
+    padding-top: 22px;
+    margin-top: 22px;
+
+    border-top: 1px solid var(--market-border);
+}
+
+.filter-group h4 {
+    color: var(--market-plum);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 15px;
+}
+
+.filter-group select {
+    width: 100%;
+    padding: 12px;
+
+    color: var(--market-text);
+    background: #FFFFFF;
+
+    border: 1px solid var(--market-border);
+    border-radius: 7px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: border-color .3s, box-shadow .3s;
+}
+
+.filter-group select:focus {
+    border-color: var(--env-primary);
+    box-shadow: 0 0 0 3px var(--env-glow);
+}
+
+.filter-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 13px 0;
+
+    color: var(--market-muted);
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+.filter-group input {
+    width: 15px;
+    height: 15px;
+
+    accent-color: var(--env-primary);
+    cursor: pointer;
+}
+
+
+/* SIDEBAR INFORMATION */
+
+.sidebar-information {
+    margin-top: 28px;
+    padding: 19px;
+
+    background: linear-gradient(
+        145deg,
+        var(--env-glow),
+        #FFFFFF
+    );
+
+    border: 1px solid var(--env-secondary);
+    border-radius: 10px;
+}
+
+.sidebar-information i {
+    display: block;
+
+    color: var(--env-primary);
+    font-size: 23px;
+
+    margin-bottom: 13px;
+}
+
+.sidebar-information h4 {
+    color: var(--market-plum);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.sidebar-information p {
+    color: var(--market-muted);
+
+    font-size: 10px;
+    line-height: 1.8;
+
+    margin: 9px 0;
+}
+
+.sidebar-information span {
+    color: var(--env-primary);
+
+    font-size: 9px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   09. MARKETPLACE TOOLBAR
+========================================================= */
+
+.marketplace-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+.toolbar-label {
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.marketplace-toolbar h2 {
+    color: var(--market-plum);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+
+    margin: 8px 0;
+}
+
+.marketplace-toolbar p {
+    color: var(--market-muted);
+    font-size: 11px;
+}
+
+.toolbar-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* SEARCH */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    min-width: 220px;
+    padding: 0 13px;
+
+    background: rgba(255, 255, 255, .95);
+
+    border: 1px solid var(--market-border);
+    border-radius: 8px;
+
+    transition: .3s;
+}
+
+.search-box:focus-within {
+    border-color: var(--env-primary);
+
+    box-shadow:
+        0 0 0 3px var(--env-glow);
+}
+
+.search-box i {
+    color: var(--env-primary);
+    font-size: 13px;
+}
+
+.search-box input {
+    width: 100%;
+
+    padding: 12px 0;
+
+    color: var(--market-text);
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+}
+
+.search-box input::placeholder {
+    color: #A69BAF;
+}
+
+
+/* SORT CONTROL */
+
+.toolbar-controls select {
+    min-width: 145px;
+    padding: 12px;
+
+    color: var(--market-plum);
+    background: #FFFFFF;
+
+    border: 1px solid var(--market-border);
+    border-radius: 8px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+
+    outline: none;
+    cursor: pointer;
+}
+
+.toolbar-controls select:focus {
+    border-color: var(--env-primary);
+}
+
+
+/* =========================================================
+   10. FABRIC PRODUCT GRID
+========================================================= */
+
+.fabric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+
+    gap: 21px;
+
+    transition: opacity .3s ease;
+}
+
+
+/* PRODUCT CARD */
+
+.fabric-card {
+    min-width: 0;
+
+    position: relative;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, .96);
+
+    border: 1px solid var(--market-border);
+    border-radius: 13px;
+
+    box-shadow:
+        0 8px 25px rgba(57, 41, 79, .045);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease,
+        border-color .4s ease;
+
+    animation: fabricAppear .45s ease both;
+}
+
+.fabric-card:hover {
+    transform: translateY(-7px);
+
+    border-color: var(--env-primary);
+
+    box-shadow:
+        0 18px 38px rgba(57, 41, 79, .10),
+        0 0 22px var(--env-glow);
+}
+
+@keyframes fabricAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================================
+   11. FABRIC IMAGES
+========================================================= */
+
+.fabric-image {
+    height: 265px;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            var(--env-secondary),
+            transparent 60%
+        ),
+        linear-gradient(
+            135deg,
+            #FFFFFF,
+            var(--market-lavender)
+        );
+}
+
+.fabric-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform .7s ease;
+}
+
+.fabric-card:hover .fabric-image img {
+    transform: scale(1.07);
+}
+
+
+/* IMAGE OVERLAY */
+
+.fabric-image::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(57, 41, 79, .03),
+        transparent 40%,
+        rgba(57, 41, 79, .08)
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   12. PRODUCT BADGES AND WISHLIST
+========================================================= */
+
+.fabric-badge {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+
+    z-index: 3;
+
+    padding: 7px 10px;
+
+    color: var(--env-primary);
+    background: rgba(255, 255, 255, .94);
+
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 5px;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    box-shadow: 0 4px 15px rgba(57, 41, 79, .06);
+}
+
+
+/* WISHLIST BUTTON */
+
+.wishlist-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    z-index: 4;
+
+    width: 36px;
+    height: 36px;
+
+    display: grid;
+    place-items: center;
+
+    color: var(--market-plum);
+    background: rgba(255, 255, 255, .96);
+
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition:
+        color .3s,
+        background .3s,
+        transform .3s;
+}
+
+.wishlist-btn:hover {
+    transform: scale(1.1);
+    color: #D64E77;
+}
+
+.wishlist-btn.wish-active {
+    color: #D64E77;
+}
+
+.wishlist-btn.wish-active i {
+    font-weight: 900;
+}
+
+
+/* =========================================================
+   13. FABRIC DETAILS
+========================================================= */
+
+.fabric-details {
+    padding: 18px;
+}
+
+.fabric-code {
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.fabric-details h3 {
+    min-height: 42px;
+
+    color: var(--market-plum);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+
+    margin: 11px 0;
+}
+
+.fabric-details p {
+    min-height: 38px;
+
+    color: var(--market-muted);
+
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+
+/* PRICE */
+
+.fabric-price {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+
+    margin-top: 17px;
+}
+
+.fabric-price strong {
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.fabric-price span {
+    color: var(--market-muted);
+    font-size: 10px;
+}
+
+
+/* STOCK */
+
+.fabric-stock {
+    margin-top: 11px;
+
+    color: #638F76;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+/* SELECT FABRIC BUTTON */
+
+.select-fabric-btn {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-top: 17px;
+    padding: 13px 14px;
+
+    color: #FFFFFF;
+    background: var(--env-primary);
+
+    border: none;
+    border-radius: 7px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition:
+        background .3s,
+        transform .3s,
+        box-shadow .3s;
+}
+
+.select-fabric-btn:hover {
+    color: #FFFFFF;
+
+    background: var(--market-plum);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 20px var(--env-glow);
+}
+
+.select-fabric-btn:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================================================
+   14. LOADING AND EMPTY STATES
+========================================================= */
+
+.loading-state,
+.no-fabrics {
+    grid-column: 1 / -1;
+
+    padding: 65px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    color: var(--market-muted);
+    background: rgba(255, 255, 255, .9);
+
+    border: 1px solid var(--market-border);
+    border-radius: 13px;
+}
+
+.loading-state i,
+.no-fabrics i {
+    color: var(--env-primary);
+    font-size: 31px;
+
+    margin-bottom: 16px;
+}
+
+.loading-state p,
+.no-fabrics p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.no-fabrics h3 {
+    color: var(--market-plum);
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: 19px;
+    margin: 8px 0;
+}
+
+
+/* =========================================================
+   15. SMART FABRIC PLACEHOLDER
+========================================================= */
+
+.fabric-visual-placeholder {
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    height: 100%;
+    min-height: 230px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    color: var(--env-primary);
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            #FFFFFF,
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            var(--env-secondary),
+            var(--market-pearl)
+        );
+}
+
+.fabric-visual-placeholder i {
+    position: relative;
+    z-index: 2;
+
+    font-size: 48px;
+}
+
+.fabric-visual-placeholder span {
+    position: relative;
+    z-index: 2;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.fabric-visual-placeholder small {
+    position: relative;
+    z-index: 2;
+
+    font-size: 11px;
+}
+
+.fabric-visual-placeholder em {
+    position: relative;
+    z-index: 2;
+
+    font-style: normal;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+.fabric-visual-ring {
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    border: 1px solid var(--env-primary);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 35px var(--env-glow),
+        inset 0 0 30px var(--env-glow);
+
+    opacity: .5;
+}
+
+
+/* CATEGORY PLACEHOLDER VISUALS */
+
+.environment-lawn .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #E5F5DF,
+        #B8D9AD,
+        #F7F8E8
+    );
+}
+
+.environment-silk .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #FFF2C9,
+        #D9B96C,
+        #FFF9E8
+    );
+}
+
+.environment-chiffon .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #FCE4EE,
+        #E8B8CE,
+        #FFF5FA
+    );
+}
+
+.environment-cotton .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #E1F0F8,
+        #B9D6E9,
+        #F7FBFF
+    );
+}
+
+.environment-bridal .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #F7E2CE,
+        #C9A16B,
+        #FFF0DF
+    );
+}
+
+.environment-organza .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #EEE5FA,
+        #C8B4E7,
+        #FAF6FF
+    );
+}
+
+.environment-velvet .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #E6D8ED,
+        #9873A9,
+        #F4EAFA
+    );
+}
+
+.environment-linen .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #EEE8D8,
+        #C8BDA0,
+        #FAF7EB
+    );
+}
+
+.environment-khaddar .fabric-visual-placeholder {
+    background: linear-gradient(
+        135deg,
+        #EAD9C8,
+        #B99373,
+        #F7EDE3
+    );
+}
+
+
+/* =========================================================
+   16. SMART TAILORING BANNER
+========================================================= */
+
+.tailoring-banner {
+    position: relative;
+    overflow: hidden;
+
+    margin: 70px 5%;
+    padding: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    background:
+        radial-gradient(
+            circle at 90% 40%,
+            var(--env-glow),
+            transparent 35%
+        ),
+        linear-gradient(
+            110deg,
+            #EDE7FA,
+            #FFFFFF,
+            #F5F0E9
+        );
+
+    border: 1px solid var(--market-border);
+    border-radius: 15px;
+
+    box-shadow: 0 12px 35px rgba(57, 41, 79, .05);
+}
+
+.tailoring-banner span {
+    color: var(--env-primary);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.tailoring-banner h2 {
+    color: var(--market-plum);
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(22px, 3vw, 29px);
+
+    margin: 12px 0;
+}
+
+.tailoring-banner p {
+    max-width: 600px;
+
+    color: var(--market-muted);
+
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.tailoring-banner a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 15px 22px;
+
+    color: #FFFFFF;
+    background: var(--market-plum);
+
+    border: 1px solid var(--market-plum);
+    border-radius: 7px;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    transition: .3s;
+}
+
+.tailoring-banner a:hover {
+    color: #FFFFFF;
+
+    background: var(--env-primary);
+    border-color: var(--env-primary);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 22px var(--env-glow);
+}
+
+
+/* =========================================================
+   17. ACCESSIBILITY AND INTERACTION
+========================================================= */
+
+.filter-btn:focus-visible,
+.select-fabric-btn:focus-visible,
+.wishlist-btn:focus-visible,
+.tailoring-banner a:focus-visible {
+    outline: 3px solid var(--market-gold);
+    outline-offset: 3px;
+}
+
+button,
+select,
+input {
+    font-family: "DM Sans", sans-serif;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   18. TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .marketplace-section {
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .fabric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .marketplace-sidebar {
+        padding: 19px;
+    }
+
+    .fabric-image {
+        height: 245px;
+    }
+
+}
+
+
+/* =========================================================
+   19. SMALL LAPTOP AND TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .market-hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+
+        padding: 45px;
+    }
+
+    .hero-interface {
+        width: 100%;
+        max-width: 430px;
+
+        margin: 0 auto;
+    }
+
+    .marketplace-section {
+        grid-template-columns: 1fr;
+    }
+
+    .marketplace-sidebar {
+        position: relative;
+        top: auto;
+    }
+
+    .marketplace-toolbar {
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .toolbar-controls {
+        width: 100%;
+    }
+
+    .search-box {
+        flex: 1;
+    }
+
+    .tailoring-banner {
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================================
+   20. MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .market-hero {
+        margin: 25px 4%;
+        padding: 33px 23px;
+
+        border-radius: 15px;
+    }
+
+    .hero-information h1 {
+        font-size: 37px;
+    }
+
+    .hero-information p {
+        font-size: 11px;
+    }
+
+    .hero-statistics {
+        gap: 22px;
+        margin-top: 26px;
+    }
+
+    .hero-statistics strong {
+        font-size: 21px;
+    }
+
+    .hero-statistics span {
+        font-size: 9px;
+    }
+
+    .hero-interface {
+        min-height: 255px;
+    }
+
+    .interface-orbit {
+        width: 185px;
+        height: 185px;
+    }
+
+    .orbit-core {
+        width: 85px;
+        height: 85px;
+    }
+
+    .fabric-categories {
+        margin: 45px 4%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .category-navigation {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .marketplace-section {
+        margin: 65px 4%;
+        gap: 20px;
+    }
+
+    .marketplace-section::before {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .marketplace-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .marketplace-toolbar h2 {
+        font-size: 22px;
+    }
+
+    .toolbar-controls {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .search-box {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .toolbar-controls select {
+        width: 100%;
+    }
+
+    .fabric-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .fabric-image {
+        height: 300px;
+    }
+
+    .fabric-details {
+        padding: 17px;
+    }
+
+    .tailoring-banner {
+        margin: 50px 4%;
+        padding: 28px 22px;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tailoring-banner a {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   21. VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .hero-information h1 {
+        font-size: 31px;
+    }
+
+    .hero-statistics {
+        gap: 15px;
+    }
+
+    .hero-statistics strong {
+        font-size: 18px;
+    }
+
+    .fabric-image {
+        height: 255px;
+    }
+
+    .filter-btn {
+        padding: 9px 10px;
+        font-size: 9px;
+    }
+
+}
+
+
+/* =========================================================
+   22. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .orbit,
+    .fabric-card {
+        animation: none !important;
+    }
+
+    .market-hero,
+    .fabric-card,
+    .fabric-image img,
+    .filter-btn {
+        transition: none !important;
+    }
+
+}
