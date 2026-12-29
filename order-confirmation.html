@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#49334D">
+
+    <title>TEXORA 2050 | Order Confirmed</title>
+
+    <!-- TEXORA GLOBAL DESIGN SYSTEM -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- PAGE SPECIFIC DESIGN -->
+    <link rel="stylesheet" href="stylesheet/order-confirmation.css">
+
+    <!-- ICONS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- ORDER CONFIRMATION ENGINE -->
+    <script src="js/order-confirmation.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- HUD BACKGROUND -->
+
+    <div class="hud-background">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+
+        <div class="hud-glow glow-two"></div>
+
+    </div>
+
+
+    <!-- ORDER CONFIRMATION PAGE -->
+
+    <main class="confirmation-page">
+
+        <section class="confirmation-card">
+
+            <!-- SUCCESS ICON -->
+
+            <div class="success-icon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+
+            <!-- SYSTEM LABEL -->
+
+            <p class="system-label">
+                TEXORA 2050 • ORDER SYSTEM
+            </p>
+
+
+            <!-- HEADING -->
+
+            <h1>Order Confirmed!</h1>
+
+            <p class="confirmation-message">
+
+                Thank you for choosing TEXORA 2050.
+
+                Your fabric order has been successfully received.
+
+            </p>
+
+
+            <!-- ORDER STATUS -->
+
+            <div class="order-status">
+
+                <span>ORDER STATUS</span>
+
+                <strong id="orderStatus">
+                    Order Received
+                </strong>
+
+            </div>
+
+
+            <!-- ORDER INFORMATION -->
+
+            <div class="order-details">
+
+                <h2>
+                    <i class="fa-solid fa-receipt"></i>
+                    Order Information
+                </h2>
+
+
+                <div class="detail-row">
+
+                    <span>Order ID</span>
+
+                    <strong id="orderID">---</strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Customer</span>
+
+                    <strong id="customerName">---</strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Phone</span>
+
+                    <strong id="customerPhone">---</strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Payment Method</span>
+
+                    <strong id="paymentMethod">---</strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Total Fabric</span>
+
+                    <strong id="totalMeters">0 Meters</strong>
+
+                </div>
+
+
+                <div class="detail-row">
+
+                    <span>Order Date</span>
+
+                    <strong id="orderDate">---</strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- ORDERED PRODUCTS -->
+
+            <div class="ordered-products">
+
+                <h2>
+                    <i class="fa-solid fa-layer-group"></i>
+                    Ordered Fabrics
+                </h2>
+
+                <div id="confirmedItems"></div>
+
+            </div>
+
+
+            <!-- FINAL TOTAL -->
+
+            <div class="final-total">
+
+                <span>Total Amount</span>
+
+                <strong id="totalAmount">
+                    Rs. 0
+                </strong>
+
+            </div>
+
+
+            <!-- ACTION BUTTONS -->
+
+            <div class="confirmation-actions">
+
+                <a href="shop.html" class="continue-shopping">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    Continue Shopping
+
+                </a>
+
+
+                <a href="index.html" class="home-button">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Back to Home
+
+                </a>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <p class="footer-note">
+
+                BEYOND FABRIC. BEYOND IMAGINATION.
+
+            </p>
+
+
+            <div class="confirmation-system">
+
+                <span class="system-indicator"></span>
+
+                TEXORA ORDER SYSTEM ACTIVE
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

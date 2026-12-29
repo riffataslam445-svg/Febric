@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEXORA 2050 | Threadverse Identity Verification</title>
+
+    <meta name="description"
+        content="Secure identity verification powered by TEXORA 2050 Threadverse Intelligence.">
+
+    <meta name="theme-color" content="#FAF9FF">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- GLOBAL DESIGN SYSTEM -->
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- OTP PAGE DESIGN -->
+    <link rel="stylesheet" href="stylesheet/otp.css">
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- OTP JAVASCRIPT -->
+    <script src="js/otp.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         UNIVERSAL HOME PAGE HUD BACKGROUND
+    ========================================== -->
+
+    <div class="hud-background" aria-hidden="true">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+        <div class="hud-glow glow-two"></div>
+
+    </div>
+
+
+    <!-- =========================================
+         HOME PAGE ANNOUNCEMENT BAR
+    ========================================== -->
+
+    <div class="announcement-bar">
+
+        <span class="status-dot"></span>
+
+        <p>
+            TEXORA INTELLIGENCE SYSTEM
+            <span>|</span>
+            THE FUTURE OF TEXTILE IS HERE
+        </p>
+
+        <span class="system-version">
+            SYSTEM 2050.01
+        </span>
+
+    </div>
+
+
+    <!-- =========================================
+         HOME PAGE MAIN NAVIGATION
+    ========================================== -->
+
+    <header class="main-header">
+
+        <div class="logo-area">
+
+            <div class="logo-symbol">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div class="logo-text">
+
+                <h1>TEXORA<span>2050</span></h1>
+
+                <p>BEYOND FABRIC</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="header-actions">
+
+            <button class="icon-button"
+                type="button"
+                aria-label="Search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+
+            <a href="my-account.html" class="dashboard-button">
+
+                <i class="fa-regular fa-user"></i>
+
+                <span>My Space</span>
+
+            </a>
+
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         OTP VERIFICATION MAIN CONTENT
+    ========================================== -->
+
+    <main class="otp-container">
+
+        <!-- FLOATING HUD INFORMATION -->
+
+        <div class="floating-label label-left">
+
+            THREADVERSE IDENTITY
+
+            <span>SECURITY PROTOCOL / 01</span>
+
+        </div>
+
+
+        <div class="floating-label label-right">
+
+            ENCRYPTION ACTIVE
+
+            <span>AUTHENTICATION / 2050</span>
+
+        </div>
+
+
+        <!-- OTP CARD -->
+
+        <section class="otp-card">
+
+            <!-- THREADVERSE VISUAL -->
+
+            <div class="threadverse-visual">
+
+                <div class="visual-orbit orbit-a"></div>
+                <div class="visual-orbit orbit-b"></div>
+                <div class="visual-orbit orbit-c"></div>
+
+                <div class="visual-scanner"></div>
+
+                <div class="visual-core">
+
+                    <div class="core-thread thread-one"></div>
+                    <div class="core-thread thread-two"></div>
+                    <div class="core-thread thread-three"></div>
+
+                    <div class="core-center">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </div>
+
+                </div>
+
+                <span class="orbit-dot dot-one"></span>
+                <span class="orbit-dot dot-two"></span>
+                <span class="orbit-dot dot-three"></span>
+
+            </div>
+
+
+            <!-- SYSTEM STATUS -->
+
+            <div class="system-status">
+
+                <span class="status-light"></span>
+
+                THREADVERSE SECURITY ACTIVE
+
+            </div>
+
+
+            <!-- HEADING -->
+
+            <h1>
+                Verify Your <span>Identity</span>
+            </h1>
+
+
+            <p class="description">
+
+                Your digital identity is almost ready.
+                Enter the six-digit verification code sent
+                to your registered email address.
+
+            </p>
+
+
+            <!-- EMAIL INFORMATION -->
+
+            <div class="email-panel">
+
+                <div class="email-icon">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                </div>
+
+
+                <div class="email-information">
+
+                    <span>VERIFICATION DESTINATION</span>
+
+                    <strong id="emailDisplay">
+                        Loading email...
+                    </strong>
+
+                </div>
+
+
+                <div class="email-status">
+                    SENT
+                </div>
+
+            </div>
+
+
+            <!-- OTP FORM -->
+
+            <form id="otpForm">
+
+                <label class="otp-label">
+                    ENTER YOUR 6-DIGIT SECURITY CODE
+                </label>
+
+
+                <div class="otp-inputs">
+
+                    <input type="text"
+                        class="otp-box"
+                        maxlength="1"
+                        inputmode="numeric"
+                        autocomplete="one-time-code"
+                        aria-label="OTP digit 1"
+                        required>
+
+                    <input type="text"
+                        class="otp-box"
+                        maxlength="1"
+                        inputmode="numeric"
+                        aria-label="OTP digit 2"
+                        required>
+
+                    <input type="text"
+                        class="otp-box"
+                        maxlength="1"
+                        inputmode="numeric"
+                        aria-label="OTP digit 3"
+                        required>
+
+                    <input type="text"
+                        class="otp-box"
+                        maxlength="1"
+                        inputmode="numeric"
+                        aria-label="OTP digit 4"
+                        required>
+
+                    <input type="text"
+                        class="otp-box"
+                        maxlength="1"
+                        inputmode="numeric"
+                        aria-label="OTP digit 5"
+                        required>
+
+                    <input type="text"
+                        class="otp-box"
+                        maxlength="1"
+                        inputmode="numeric"
+                        aria-label="OTP digit 6"
+                        required>
+
+                </div>
+
+
+                <!-- VERIFY BUTTON -->
+
+                <button type="submit" id="verifyButton">
+
+                    <span>VERIFY IDENTITY</span>
+
+                    <i class="fa-solid fa-arrow-right button-arrow"></i>
+
+                </button>
+
+
+                <!-- OTP MESSAGE -->
+
+                <div id="otpMessage" role="status" aria-live="polite"></div>
+
+
+            </form>
+
+
+            <!-- RESEND OTP -->
+
+            <div class="resend-area">
+
+                <span>Didn't receive your code?</span>
+
+                <button type="button" id="resendButton">
+
+                    RESEND CODE
+
+                </button>
+
+            </div>
+
+
+            <!-- CHANGE EMAIL -->
+
+            <button type="button" id="changeEmailButton">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                CHANGE EMAIL ADDRESS
+
+            </button>
+
+
+            <!-- SECURITY PANEL -->
+
+            <div class="security-panel">
+
+                <div class="security-icon">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>SECURE IDENTITY PROTECTION</strong>
+
+                    <p>
+                        Your verification code is private and
+                        protected by TEXORA security protocols.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SECURITY FOOTER -->
+
+            <div class="security-footer">
+
+                <span>TXR / IDENTITY ENGINE</span>
+
+                <span>ENCRYPTION ACTIVE</span>
+
+                <span>VERSION 2050.01</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         HOME PAGE FOOTER
+    ========================================== -->
+
+    <footer class="main-footer">
+
+        <div class="footer-brand">
+
+            <h2>TEXORA<span>2050</span></h2>
+
+            <p>
+                Beyond Fabric. Beyond Imagination.
+            </p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 TEXORA 2050. All Rights Reserved.
+            </p>
+
+            <span>
+                THE FUTURE OF FABRIC
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         HEADER NAVIGATION JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const menuToggle = document.getElementById("menuToggle");
+            const navigation = document.getElementById("navigation");
+
+            if (menuToggle && navigation) {
+
+                menuToggle.addEventListener("click", function () {
+
+                    navigation.classList.toggle("show");
+
+                    const icon = menuToggle.querySelector("i");
+
+                    if (icon) {
+
+                        icon.classList.toggle("fa-bars");
+                        icon.classList.toggle("fa-xmark");
+
+                    }
+
+                });
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

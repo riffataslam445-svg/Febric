@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#FAF9FF">
+    <meta name="description" content="TEXORA 2050 Shopkeeper Intelligence Dashboard">
+
+    <title>TEXORA 2050 | Shopkeeper Intelligence</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- GLOBAL STYLES -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- PAGE STYLES -->
+    <link rel="stylesheet" href="stylesheet/shopkeeper.css">
+
+</head>
+
+
+<body class="shopkeeper-page">
+
+    <!-- =========================================
+         HUD BACKGROUND
+    ========================================== -->
+
+    <div class="hud-background">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+
+        <div class="hud-glow glow-two"></div>
+
+        <div class="hud-orbit orbit-one"></div>
+
+        <div class="hud-orbit orbit-two"></div>
+
+    </div>
+
+
+    <!-- =========================================
+         DASHBOARD LAYOUT
+    ========================================== -->
+
+    <div class="dashboard-layout">
+
+
+        <!-- =====================================
+             SIDEBAR
+        ====================================== -->
+
+        <aside class="sidebar">
+
+
+            <!-- TEXORA HOME PAGE LOGO -->
+
+            <a href="index.html" class="brand logo-area">
+
+                <span class="brand-icon logo-symbol">
+                    <i class="fa-solid fa-shirt"></i>
+                </span>
+
+                <span class="brand-text logo-text">
+
+                    <strong>
+                        TEXORA <span></span>
+                    </strong>
+
+                    <small>
+                        BEYOND FABRIC. BEYOND IMAGINATION.
+                    </small>
+
+                </span>
+
+            </a>
+
+
+            <div class="sidebar-divider"></div>
+
+
+            <!-- SIDEBAR LABEL -->
+
+            <div class="sidebar-label">
+                BUSINESS CONTROL
+            </div>
+
+
+            <!-- SIDEBAR NAVIGATION -->
+
+            <nav class="side-nav">
+
+                <a href="#overview" class="active">
+
+                    <i class="fa-solid fa-chart-pie"></i>
+
+                    <span>Overview</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#inventory">
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+
+                    <span>Inventory</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#orders">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span>Customer Orders</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#alerts">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span>Stock Alerts</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+
+                <div class="sidebar-system-card">
+
+                    <span class="system-indicator"></span>
+
+                    <div>
+
+                        <strong>SYSTEM ONLINE</strong>
+
+                        <small>All systems operational</small>
+
+                    </div>
+
+                </div>
+
+
+                <a href="ecosystem.html">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Ecosystem
+
+                </a>
+
+
+                <a href="shop.html">
+
+                    <i class="fa-solid fa-store"></i>
+
+                    Marketplace
+
+                </a>
+
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================
+             MAIN DASHBOARD
+        ====================================== -->
+
+        <main class="dashboard-main">
+
+
+            <!-- =================================
+                 HOME PAGE STYLE HEADER
+            ================================== -->
+
+            <header class="topbar">
+
+
+                <!-- TEXORA BRAND -->
+
+                <a href="index.html" class="topbar-logo">
+
+                    <span class="topbar-logo-symbol">
+                        <i class="fa-solid fa-shirt"></i>
+                    </span>
+
+                    <span class="topbar-logo-text">
+
+                        <strong>
+                            TEXORA <span></span>
+                        </strong>
+
+                        <small>
+                            BEYOND FABRIC. BEYOND IMAGINATION.
+                        </small>
+
+                    </span>
+
+                </a>
+
+
+                <!-- HEADER TITLE -->
+
+                <div class="topbar-heading">
+
+                    <span class="eyebrow">
+                        TEXORA BUSINESS NETWORK 
+                    </span>
+
+                    <h1>
+                        Shopkeeper
+                        <span>Intelligence</span>
+                    </h1>
+
+                    <p>
+                        Advanced Textile Business Management System
+                    </p>
+
+                </div>
+
+
+                <!-- HEADER ACTIONS -->
+
+                <div class="topbar-right">
+
+                    <div class="live-indicator">
+
+                        <span></span>
+
+                        LIVE DASHBOARD
+
+                    </div>
+
+
+                    <div class="profile-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =================================
+                 OVERVIEW / WELCOME
+            ================================== -->
+
+            <section class="welcome-panel" id="overview">
+
+
+                <div class="welcome-content">
+
+                    <span class="eyebrow">
+
+                        <i class="fa-solid fa-satellite-dish"></i>
+
+                        BUSINESS COMMAND CENTER
+
+                    </span>
+
+
+                    <h2>
+
+                        Your Textile Business.
+
+                        <br>
+
+                        <span>Under Intelligent Control.</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Monitor inventory, manage customer orders,
+                        track fabric consumption and control your
+                        entire textile business through one
+                        intelligent dashboard.
+
+                    </p>
+
+
+                    <div class="welcome-tags">
+
+                        <span>
+
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                            SMART INVENTORY
+
+                        </span>
+
+
+                        <span>
+
+                            <i class="fa-solid fa-microchip"></i>
+
+                            AI MONITORING
+
+                        </span>
+
+
+                        <span>
+
+                            <i class="fa-solid fa-network-wired"></i>
+
+                            LIVE NETWORK
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- WELCOME HUD ART -->
+
+                <div class="welcome-art">
+
+                    <div class="welcome-orbit orbit-large"></div>
+
+                    <div class="welcome-orbit orbit-small"></div>
+
+
+                    <div class="welcome-art-core">
+
+                        <i class="fa-solid fa-layer-group"></i>
+
+                    </div>
+
+
+                    <span class="art-code">
+                        TXR 
+                    </span>
+
+
+                    <small>
+                        CONNECTED BUSINESS SYSTEM
+                    </small>
+
+
+                    <span class="art-corner corner-one"></span>
+
+                    <span class="art-corner corner-two"></span>
+
+                    <span class="art-corner corner-three"></span>
+
+                    <span class="art-corner corner-four"></span>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 BUSINESS STATISTICS
+            ================================== -->
+
+            <section class="stats-grid">
+
+
+                <!-- TOTAL PRODUCTS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon purple">
+
+                            <i class="fa-solid fa-boxes-stacked"></i>
+
+                        </div>
+
+                        <span class="stat-code">
+                            INV / 01
+                        </span>
+
+                    </div>
+
+
+                    <span class="stat-label">
+                        Total Fabric Types
+                    </span>
+
+
+                    <strong id="totalProducts">0</strong>
+
+
+                    <small>
+                        Registered inventory items
+                    </small>
+
+
+                    <div class="stat-bottom-line"></div>
+
+                </article>
+
+
+
+                <!-- TOTAL STOCK -->
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon gold">
+
+                            <i class="fa-solid fa-ruler"></i>
+
+                        </div>
+
+                        <span class="stat-code">
+                            STK / 02
+                        </span>
+
+                    </div>
+
+
+                    <span class="stat-label">
+                        Available Stock
+                    </span>
+
+
+                    <strong id="totalStock">0 m</strong>
+
+
+                    <small>
+                        Total fabric meters
+                    </small>
+
+
+                    <div class="stat-bottom-line"></div>
+
+                </article>
+
+
+
+                <!-- TOTAL ORDERS -->
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon green">
+
+                            <i class="fa-solid fa-receipt"></i>
+
+                        </div>
+
+                        <span class="stat-code">
+                            ORD / 03
+                        </span>
+
+                    </div>
+
+
+                    <span class="stat-label">
+                        Customer Orders
+                    </span>
+
+
+                    <strong id="totalOrders">0</strong>
+
+
+                    <small>
+                        Tailoring requests received
+                    </small>
+
+
+                    <div class="stat-bottom-line"></div>
+
+                </article>
+
+
+
+                <!-- LOW STOCK -->
+
+                <article class="stat-card">
+
+                    <div class="stat-card-top">
+
+                        <div class="stat-icon rose">
+
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        </div>
+
+                        <span class="stat-code">
+                            ALT / 04
+                        </span>
+
+                    </div>
+
+
+                    <span class="stat-label">
+                        Low Stock Alerts
+                    </span>
+
+
+                    <strong id="lowStockCount">0</strong>
+
+
+                    <small>
+                        Items requiring attention
+                    </small>
+
+
+                    <div class="stat-bottom-line"></div>
+
+                </article>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 FABRIC INVENTORY
+            ================================== -->
+
+            <section class="content-section" id="inventory">
+
+
+                <div class="section-title">
+
+                    <div>
+
+                        <span class="eyebrow">
+
+                            <i class="fa-solid fa-database"></i>
+
+                            STOCK MANAGEMENT / 01
+
+                        </span>
+
+
+                        <h2>
+                            Fabric Inventory
+                        </h2>
+
+
+                        <p>
+                            Manage fabric collections, pricing
+                            and available stock.
+                        </p>
+
+                    </div>
+
+
+
+                    <button class="primary-btn" id="addFabricBtn">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Add Fabric
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- INVENTORY FILTERS -->
+
+                <div class="inventory-toolbar">
+
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="search"
+                            id="inventorySearch"
+                            placeholder="Search fabric or bundle ID..."
+                        >
+
+                    </div>
+
+
+
+                    <div class="category-select">
+
+                        <i class="fa-solid fa-filter"></i>
+
+                        <select id="inventoryCategory">
+
+                            <option value="all">All Categories</option>
+
+                            <option value="lawn">Lawn</option>
+
+                            <option value="silk">Silk</option>
+
+                            <option value="chiffon">Chiffon</option>
+
+                            <option value="cotton">Cotton</option>
+
+                            <option value="bridal">Bridal</option>
+
+                            <option value="organza">Organza</option>
+
+                            <option value="velvet">Velvet</option>
+
+                            <option value="linen">Linen</option>
+
+                            <option value="khaddar">Khaddar</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- INVENTORY TABLE -->
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>FABRIC</th>
+
+                                <th>BUNDLE ID</th>
+
+                                <th>CATEGORY</th>
+
+                                <th>PRICE / M</th>
+
+                                <th>STOCK / M</th>
+
+                                <th>STATUS</th>
+
+                                <th>ACTION</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="inventoryTable">
+
+                            <tr>
+
+                                <td colspan="7">
+                                    Loading inventory...
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+
+                <div class="section-footer">
+
+                    <span>
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        INVENTORY DATA PROTECTED
+
+                    </span>
+
+
+                    <span>
+                        TEXORA STOCK ENGINE / ACTIVE
+                    </span>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 CUSTOMER ORDERS
+            ================================== -->
+
+            <section class="content-section" id="orders">
+
+
+                <div class="section-title">
+
+                    <div>
+
+                        <span class="eyebrow">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                            CUSTOMER MANAGEMENT / 02
+
+                        </span>
+
+
+                        <h2>
+                            Tailoring Orders
+                        </h2>
+
+
+                        <p>
+                            Monitor customer fabric orders
+                            and production progress.
+                        </p>
+
+                    </div>
+
+
+
+                    <span class="section-count" id="orderCount">
+                        0 Orders
+                    </span>
+
+                </div>
+
+
+
+                <!-- ORDERS TABLE -->
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>ORDER ID</th>
+
+                                <th>FABRIC</th>
+
+                                <th>QUANTITY</th>
+
+                                <th>SUITS</th>
+
+                                <th>DESIGN</th>
+
+                                <th>PRODUCTION</th>
+
+                                <th>UPDATE</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="ordersTable">
+
+                            <tr>
+
+                                <td colspan="7">
+                                    No customer orders available.
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+
+                <div class="section-footer">
+
+                    <span>
+
+                        <i class="fa-solid fa-arrows-rotate"></i>
+
+                        ORDER TRACKING SYSTEM
+
+                    </span>
+
+
+                    <span>
+                        PRODUCTION NETWORK / ACTIVE
+                    </span>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 STOCK ALERTS
+            ================================== -->
+
+            <section class="content-section alert-section" id="alerts">
+
+
+                <div class="section-title">
+
+                    <div>
+
+                        <span class="eyebrow">
+
+                            <i class="fa-solid fa-bell"></i>
+
+                            INVENTORY INTELLIGENCE / 03
+
+                        </span>
+
+
+                        <h2>
+                            Stock Alerts
+                        </h2>
+
+
+                        <p>
+                            Identify low-stock fabrics and
+                            monitor inventory requirements.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div id="stockAlerts" class="alert-list"></div>
+
+
+            </section>
+
+
+
+            <!-- =================================
+                 HOME PAGE STYLE FOOTER
+            ================================== -->
+
+            <footer class="dashboard-footer">
+
+
+                <!-- FOOTER BRAND -->
+
+                <a href="index.html" class="footer-brand">
+
+
+                    <span class="footer-logo">
+
+                        <i class="fa-solid fa-shirt"></i>
+
+                    </span>
+
+
+                    <span class="footer-brand-text">
+
+                        <strong>
+                            TEXORA <span></span>
+                        </strong>
+
+                        <small>
+                            BEYOND FABRIC. BEYOND IMAGINATION.
+                        </small>
+
+                    </span>
+
+                </a>
+
+
+
+                <!-- FOOTER SYSTEM STATUS -->
+
+                <div class="footer-system">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    SHOPKEEPER INTELLIGENCE SYSTEM
+
+                </div>
+
+
+
+                <!-- FOOTER COPYRIGHT -->
+
+                <div class="footer-bottom">
+
+                    <span>
+                        © 2050 TEXORA
+                    </span>
+
+                    <span>
+                        BEYOND FABRIC. BEYOND IMAGINATION.
+                    </span>
+
+                    <span>
+                        BUSINESS NETWORK / ACTIVE
+                    </span>
+
+                </div>
+
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================
+         ADD FABRIC MODAL
+    ========================================== -->
+
+    <div class="modal-overlay" id="fabricModal">
+
+        <div class="modal-box">
+
+
+            <button
+                class="modal-close"
+                id="closeFabricModal"
+                type="button"
+                aria-label="Close modal"
+            >
+                &times;
+            </button>
+
+
+
+            <span class="eyebrow">
+
+                <i class="fa-solid fa-plus-circle"></i>
+
+                INVENTORY REGISTRATION
+
+            </span>
+
+
+
+            <h2>
+                Add New Fabric
+            </h2>
+
+
+
+            <p class="modal-description">
+
+                Register a new fabric collection
+                in your business inventory.
+
+            </p>
+
+
+
+            <form id="fabricForm">
+
+
+                <label for="newFabricName">
+                    Fabric Name
+                </label>
+
+
+                <input
+                    type="text"
+                    id="newFabricName"
+                    required
+                    placeholder="Example: Premium Royal Lawn"
+                >
+
+
+
+                <label for="newFabricCategory">
+                    Category
+                </label>
+
+
+                <select id="newFabricCategory" required>
+
+                    <option value="">Select Category</option>
+
+                    <option value="Lawn">Lawn</option>
+
+                    <option value="Silk">Silk</option>
+
+                    <option value="Chiffon">Chiffon</option>
+
+                    <option value="Cotton">Cotton</option>
+
+                    <option value="Bridal">Bridal</option>
+
+                    <option value="Organza">Organza</option>
+
+                    <option value="Velvet">Velvet</option>
+
+                    <option value="Linen">Linen</option>
+
+                    <option value="Khaddar">Khaddar</option>
+
+                </select>
+
+
+
+                <label for="newFabricPrice">
+                    Price per Meter (Rs.)
+                </label>
+
+
+                <input
+                    type="number"
+                    id="newFabricPrice"
+                    min="1"
+                    required
+                    placeholder="Enter price"
+                >
+
+
+
+                <label for="newFabricStock">
+                    Available Stock (Meters)
+                </label>
+
+
+                <input
+                    type="number"
+                    id="newFabricStock"
+                    min="0.5"
+                    step="0.5"
+                    required
+                    placeholder="Enter stock quantity"
+                >
+
+
+
+                <label for="newFabricQuality">
+                    Quality
+                </label>
+
+
+                <select id="newFabricQuality">
+
+                    <option value="Premium">Premium</option>
+
+                    <option value="Luxury">Luxury</option>
+
+                    <option value="Everyday">Everyday</option>
+
+                    <option value="Bridal">Bridal</option>
+
+                </select>
+
+
+
+                <button
+                    type="submit"
+                    class="primary-btn full-btn"
+                >
+
+                    <i class="fa-solid fa-floppy-disk"></i>
+
+                    Save Fabric
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================
+         STOCK UPDATE MODAL
+    ========================================== -->
+
+    <div class="modal-overlay" id="stockModal">
+
+        <div class="modal-box">
+
+
+            <button
+                class="modal-close"
+                id="closeStockModal"
+                type="button"
+                aria-label="Close modal"
+            >
+                &times;
+            </button>
+
+
+
+            <span class="eyebrow">
+
+                <i class="fa-solid fa-boxes-stacked"></i>
+
+                STOCK CONTROL
+
+            </span>
+
+
+
+            <h2>
+                Update Fabric Stock
+            </h2>
+
+
+
+            <p class="modal-description">
+
+                Modify the available quantity
+                of your selected fabric.
+
+            </p>
+
+
+
+            <form id="stockForm">
+
+
+                <input
+                    type="hidden"
+                    id="stockFabricId"
+                >
+
+
+
+                <label for="stockFabricName">
+                    Fabric
+                </label>
+
+
+                <input
+                    type="text"
+                    id="stockFabricName"
+                    readonly
+                >
+
+
+
+                <label for="stockNewQuantity">
+                    New Available Quantity (Meters)
+                </label>
+
+
+                <input
+                    type="number"
+                    id="stockNewQuantity"
+                    min="0"
+                    step="0.5"
+                    required
+                    placeholder="Enter new stock quantity"
+                >
+
+
+
+                <button
+                    type="submit"
+                    class="primary-btn full-btn"
+                >
+
+                    <i class="fa-solid fa-arrows-rotate"></i>
+
+                    Update Stock
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="js/shopkeeper.js" defer></script>
+
+
+</body>
+
+</html>

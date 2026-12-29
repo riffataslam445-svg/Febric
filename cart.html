@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEXORA 2050 | Shopping Cart</title>
+
+    <meta name="description" content="Manage your selected fabrics and complete your TEXORA 2050 marketplace order.">
+
+    <!-- GOOGLE FONTS -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+    <link rel="stylesheet" href="stylesheet/cart.css">
+    <link rel="stylesheet" href="stylesheet/ether-global.css">
+</head>
+
+<body>
+
+    <!-- HUD BACKGROUND -->
+
+    <div class="hud-background" aria-hidden="true">
+        <div class="hud-grid"></div>
+        <div class="hud-glow glow-one"></div>
+        <div class="hud-glow glow-two"></div>
+    </div>
+
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+
+        <span class="status-dot"></span>
+
+        <p>
+            TEXORA INTELLIGENCE SYSTEM
+            <span>|</span>
+            THE FUTURE OF TEXTILE IS HERE
+        </p>
+
+        <span class="system-version">SYSTEM 2050.01</span>
+
+    </div>
+
+
+    <!-- MAIN HEADER -->
+
+    <header class="main-header">
+
+        <div class="logo-area">
+
+            <div class="logo-symbol">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div class="logo-text">
+                <h1>TEXORA<span></span></h1>
+                <p>BEYOND FABRIC</p>
+            </div>
+
+        </div>
+
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="shop.html">Explore Fabrics</a>
+
+            <a href="ai-designer.html">AI Studio</a>
+
+            <a href="tailoring.html">Smart Tailoring</a>
+
+            <a href="ecosystem.html">Ecosystem</a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button class="icon-button" type="button" aria-label="Search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+            <a href="my-account.html" class="dashboard-button">
+
+                <i class="fa-regular fa-user"></i>
+
+                <span>My Space</span>
+
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- CART PAGE -->
+
+    <main class="cart-page">
+
+        <header class="cart-heading">
+
+            <span>TEXORA / SMART MARKETPLACE</span>
+
+            <h1>Shopping Cart</h1>
+
+            <p>
+                Your selected fabrics, ready for your next creation.
+            </p>
+
+        </header>
+
+
+        <section class="cart-layout">
+
+            <!-- CART ITEMS -->
+
+            <div class="cart-items">
+
+                <h2>Your Selected Fabrics</h2>
+
+                <div id="cartItems">
+
+                    <div class="empty-cart">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        <h3>Your Cart is Empty</h3>
+
+                        <p>
+                            Explore our exclusive fabric collection.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <a href="shop.html" class="continue-shopping">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Continue Shopping
+
+                </a>
+
+            </div>
+
+
+            <!-- ORDER SUMMARY -->
+
+            <aside class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+
+                <div class="summary-row">
+
+                    <span>Total Meters</span>
+
+                    <strong id="totalMeters">0</strong>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Subtotal</span>
+
+                    <strong id="cartSubtotal">Rs. 0</strong>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Delivery</span>
+
+                    <strong>Calculated at checkout</strong>
+
+                </div>
+
+
+                <div class="summary-row summary-total">
+
+                    <span>Total</span>
+
+                    <strong id="cartTotal">Rs. 0</strong>
+
+                </div>
+
+
+                <button class="checkout-btn" id="checkoutBtn" type="button">
+
+                    Proceed to Checkout
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="footer-brand">
+
+            <h2>TEXORA<span></span></h2>
+
+            <p>Beyond Fabric. Beyond Imagination.</p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 TEXORA 2050. All Rights Reserved.</p>
+
+            <span>THE FUTURE OF FABRIC</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- GLOBAL JAVASCRIPT -->
+
+    <script src="js/app.js" defer></script>
+
+    <script src="js/ether-global.js" defer></script>
+
+    <!-- CART JAVASCRIPT -->
+
+    <script src="js/cart.js" defer></script>
+
+</body>
+
+</html>

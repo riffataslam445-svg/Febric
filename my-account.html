@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEXORA 2050 | Digital Passport</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- GLOBAL HOME PAGE STYLES -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- ACCOUNT PAGE STYLES -->
+    <link rel="stylesheet" href="stylesheet/my-account.css">
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- ACCOUNT JAVASCRIPT -->
+    <script src="js/my-account.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         HOME PAGE HUD BACKGROUND
+    ========================================== -->
+
+    <div class="hud-background">
+        <div class="hud-grid"></div>
+        <div class="hud-glow glow-one"></div>
+        <div class="hud-glow glow-two"></div>
+    </div>
+
+
+    <!-- =========================================
+         ANNOUNCEMENT BAR
+    ========================================== -->
+
+    <div class="announcement-bar">
+
+        <div class="announcement-content">
+
+            <span class="status-dot"></span>
+
+            <span>
+                TEXORA INTELLIGENCE SYSTEM |
+                THE FUTURE OF TEXTILE IS HERE
+            </span>
+
+        </div>
+
+        <span class="system-version">
+            SYSTEM 2050.01
+        </span>
+
+    </div>
+
+
+    <!-- =========================================
+         HOME PAGE HEADER
+    ========================================== -->
+
+    <header class="main-header">
+
+        <div class="logo-area">
+
+            <div class="logo-symbol">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div class="logo-text">
+
+                <h1>TEXORA<span></span></h1>
+
+                <small>BEYOND FABRIC</small>
+
+            </div>
+
+        </div>
+
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="shop.html">Explore Fabrics</a>
+
+            <a href="ai-designer.html">AI Studio</a>
+
+            <a href="tailoring.html">Smart Tailoring</a>
+
+            <a href="ecosystem.html">Ecosystem</a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button class="icon-button" type="button" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <a href="my-account.html" class="dashboard-button active">
+                <i class="fa-regular fa-user"></i>
+                My Space
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         DIGITAL PASSPORT DASHBOARD
+    ========================================== -->
+
+    <main class="dashboard">
+
+
+        <!-- WELCOME SECTION -->
+
+        <section class="welcome">
+
+            <div>
+
+                <span class="eyebrow">
+                    YOUR PERSONAL THREADVERSE
+                </span>
+
+                <h1>
+                    Welcome,
+                    <span id="welcomeName">Explorer</span>
+                </h1>
+
+                <p>
+                    Your identity. Your fabrics. Your universe.
+                </p>
+
+            </div>
+
+
+            <div class="identity-badge">
+
+                <span>✧</span>
+
+                VERIFIED MEMBER
+
+            </div>
+
+        </section>
+
+
+        <!-- DIGITAL PASSPORT -->
+
+        <section class="passport">
+
+            <div class="passport-content">
+
+                <div class="passport-label">
+                    TEXORA DIGITAL PASSPORT
+                </div>
+
+                <h2 id="passportName">
+                    Loading Identity...
+                </h2>
+
+                <p id="passportEmail">
+                    Loading email...
+                </p>
+
+                <div class="passport-number">
+
+                    <small>
+                        YOUR UNIQUE TEXORA ID
+                    </small>
+
+                    <strong id="texoraID">
+                        TXR-LOADING
+                    </strong>
+
+                </div>
+
+                <div class="passport-footer">
+
+                    <span>THREADVERSE MEMBER</span>
+
+                    <span>EST. 2050</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="passport-symbol">
+
+                <div class="passport-orbit orbit-a"></div>
+
+                <div class="passport-orbit orbit-b"></div>
+
+                <div class="passport-core">
+                    T
+                </div>
+
+                <span>TXR</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCOUNT OVERVIEW -->
+
+        <section class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <span>01 / IDENTITY</span>
+
+                <h3 id="identityStatus">
+                    Checking...
+                </h3>
+
+                <small>
+                    Account verification
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>02 / ORDERS</span>
+
+                <h3 id="orderCount">
+                    0
+                </h3>
+
+                <small>
+                    Total purchases
+                </small>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>03 / FABRIC</span>
+
+                <h3 id="fabricMeters">
+                    0 m
+                </h3>
+
+                <small>
+                    Total ordered meters
+                </small>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- IDENTITY VERIFICATION -->
+
+        <section class="section-card">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        SECURITY PROTOCOL
+                    </span>
+
+                    <h2>
+                        Identity Passport
+                    </h2>
+
+                </div>
+
+                <span class="secure-label">
+                    SECURE / TXR
+                </span>
+
+            </div>
+
+
+            <div class="verification-list">
+
+
+                <div class="verification-item">
+
+                    <span class="verification-icon">
+                        <i class="fa-regular fa-envelope"></i>
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Email Verification
+                        </strong>
+
+                        <small>
+                            Registered email authentication
+                        </small>
+
+                    </div>
+
+                    <b id="emailVerified">
+                        Checking...
+                    </b>
+
+                </div>
+
+
+                <div class="verification-item">
+
+                    <span class="verification-icon">
+                        <i class="fa-solid fa-satellite-dish"></i>
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Orbital Verification
+                        </strong>
+
+                        <small>
+                            Threadverse synchronization
+                        </small>
+
+                    </div>
+
+                    <b id="orbitalVerified">
+                        Checking...
+                    </b>
+
+                </div>
+
+
+                <div class="verification-item">
+
+                    <span class="verification-icon">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Prismatic Verification
+                        </strong>
+
+                        <small>
+                            Color matrix authentication
+                        </small>
+
+                    </div>
+
+                    <b id="matrixVerified">
+                        Checking...
+                    </b>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFILE -->
+
+        <section class="section-card">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        PERSONAL INFORMATION
+                    </span>
+
+                    <h2>
+                        Your Profile
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-grid">
+
+
+                <div class="profile-field">
+
+                    <small>FULL NAME</small>
+
+                    <strong id="profileName">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+                <div class="profile-field">
+
+                    <small>EMAIL ADDRESS</small>
+
+                    <strong id="profileEmail">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+                <div class="profile-field">
+
+                    <small>PHONE NUMBER</small>
+
+                    <strong id="profilePhone">
+                        Not provided
+                    </strong>
+
+                </div>
+
+
+                <div class="profile-field">
+
+                    <small>MEMBER SINCE</small>
+
+                    <strong id="memberSince">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDERS -->
+
+        <section class="section-card">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        YOUR PURCHASE HISTORY
+                    </span>
+
+                    <h2>
+                        My Orders
+                    </h2>
+
+                </div>
+
+
+                <a href="shop.html" class="shop-link">
+
+                    EXPLORE FABRICS ↗
+
+                </a>
+
+            </div>
+
+
+            <div id="ordersContainer" class="orders-container">
+
+                <div class="loading-message">
+                    Loading your orders...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCOUNT MESSAGE -->
+
+        <div id="accountMessage" aria-live="polite"></div>
+
+
+    </main>
+
+
+    <!-- =========================================
+         HOME PAGE FOOTER
+    ========================================== -->
+
+    <footer class="main-footer">
+
+        <div class="footer-brand">
+
+            <h2>
+                TEXORA<span></span>
+            </h2>
+
+            <p>
+                Beyond Fabric. Beyond Imagination.
+            </p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2050 TEXORA. ALL RIGHTS RESERVED.
+            </span>
+
+            <span>
+                THE FUTURE OF FABRIC
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         HEADER MENU FUNCTIONALITY
+    ========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const menuToggle = document.getElementById("menuToggle");
+
+            const navigation = document.getElementById("navigation");
+
+            if (menuToggle && navigation) {
+
+                menuToggle.addEventListener("click", function () {
+
+                    navigation.classList.toggle("show");
+
+                    const icon = menuToggle.querySelector("i");
+
+                    if (icon) {
+
+                        icon.classList.toggle("fa-bars");
+
+                        icon.classList.toggle("fa-xmark");
+
+                    }
+
+                });
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

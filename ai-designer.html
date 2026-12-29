@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEXORA 2050 | AI Suit Designer</title>
+
+    <meta name="description"
+        content="Create unique Pakistani fashion designs with TEXORA 2050 AI Suit Designer.">
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- GLOBAL TEXORA CSS -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- PAGE CSS -->
+    <link rel="stylesheet" href="stylesheet/ai-designer.css">
+
+    <!-- ETHER CSS -->
+    <link rel="stylesheet" href="stylesheet/ether-global.css">
+
+</head>
+
+<body>
+
+    <!-- HUD BACKGROUND -->
+    <div class="hud-background" aria-hidden="true">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+
+        <div class="hud-glow glow-two"></div>
+
+    </div>
+
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+
+        <span class="status-dot"></span>
+
+        <p>
+            TEXORA INTELLIGENCE SYSTEM
+            <span>|</span>
+            THE FUTURE OF TEXTILE IS HERE
+        </p>
+
+        <span class="system-version">SYSTEM 2050.01</span>
+
+    </div>
+
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+
+        <div class="logo-area">
+
+            <div class="logo-symbol">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div class="logo-text">
+
+                <h1>TEXORA<span></span></h1>
+
+                <p>BEYOND FABRIC</p>
+
+            </div>
+
+        </div>
+
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="shop.html">Explore Fabrics</a>
+
+            <a href="ai-designer.html" class="active">AI Studio</a>
+
+            <a href="tailoring.html">Smart Tailoring</a>
+
+            <a href="ecosystem.html">Ecosystem</a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button class="icon-button" type="button" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <a href="my-account.html" class="dashboard-button">
+
+                <i class="fa-regular fa-user"></i>
+
+                <span>My Space</span>
+
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                type="button" aria-label="Open navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- AI DESIGNER MAIN CONTENT -->
+    <main class="ai-designer-page">
+
+
+        <!-- PAGE HEADING -->
+        <section class="designer-heading">
+
+            <span class="designer-eyebrow">
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                FUTURE OF FASHION
+
+            </span>
+
+            <h1>
+                AI Suit <span>Designer</span>
+            </h1>
+
+            <p>
+                Transform your imagination into unique Pakistani fashion
+                designs with artificial intelligence.
+            </p>
+
+            <div class="designer-status">
+
+                <span class="status-dot"></span>
+
+                AI DESIGN ENGINE READY
+
+            </div>
+
+        </section>
+
+
+        <!-- DESIGNER WORKSPACE -->
+        <section class="designer-workspace">
+
+
+            <!-- CUSTOMIZATION PANEL -->
+            <div class="designer-panel customization-panel">
+
+                <div class="panel-heading">
+
+                    <div class="panel-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+
+                    <div>
+
+                        <span>DESIGN CONFIGURATION</span>
+
+                        <h2>Customize Your Design</h2>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DESIGN FORM -->
+                <form id="designerForm">
+
+
+                    <div class="form-group">
+
+                        <label for="category">
+                            Fabric Category
+                        </label>
+
+                        <select id="category">
+
+                            <option value="lawn">Pakistani Lawn</option>
+
+                            <option value="silk">Silk</option>
+
+                            <option value="chiffon">Chiffon</option>
+
+                            <option value="cotton">Cotton</option>
+
+                            <option value="bridal">Bridal</option>
+
+                            <option value="organza">Organza</option>
+
+                            <option value="velvet">Velvet</option>
+
+                            <option value="linen">Linen</option>
+
+                            <option value="khaddar">Khaddar</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="suitType">
+                            Suit Type
+                        </label>
+
+                        <select id="suitType">
+
+                            <option>three piece Pakistani suit</option>
+
+                            <option>two piece Pakistani suit</option>
+
+                            <option>embroidered shirt and trouser</option>
+
+                            <option>long Pakistani maxi</option>
+
+                            <option>Pakistani formal dress</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="color">
+                            Preferred Colour
+                        </label>
+
+                        <select id="color">
+
+                            <option>Pastel Pink</option>
+
+                            <option>Lavender</option>
+
+                            <option>Ivory White</option>
+
+                            <option>Emerald Green</option>
+
+                            <option>Royal Blue</option>
+
+                            <option>Peach</option>
+
+                            <option>Black and Gold</option>
+
+                            <option>Maroon</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="style">
+                            Design Style
+                        </label>
+
+                        <select id="style">
+
+                            <option>Floral Printed</option>
+
+                            <option>Digital Printed</option>
+
+                            <option>Traditional Pakistani Embroidery</option>
+
+                            <option>Luxury Minimalist</option>
+
+                            <option>Geometric Pattern</option>
+
+                            <option>Traditional Pakistani Block Print</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button type="submit"
+                        id="generateBtn"
+                        class="generate-design-button">
+
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                        Generate AI Design
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+
+                <div id="status"
+                    class="designer-message"
+                    aria-live="polite">
+                </div>
+
+
+                <div class="security-note">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    TEXORA AI DESIGN INTELLIGENCE
+
+                </div>
+
+            </div>
+
+
+            <!-- PREVIEW PANEL -->
+            <div class="designer-panel preview-panel">
+
+                <div class="panel-heading">
+
+                    <div class="panel-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+
+                    <div>
+
+                        <span>LIVE VISUALIZATION</span>
+
+                        <h2>AI Design Preview</h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="preview" id="preview">
+
+                    <div class="placeholder">
+
+                        <div class="preview-placeholder-icon">
+
+                            <i class="fa-solid fa-shirt"></i>
+
+                        </div>
+
+                        <h3>Your Design Studio</h3>
+
+                        <p>
+                            Your AI-generated Pakistani suit design
+                            will appear here.
+                        </p>
+
+                        <span>WAITING FOR DESIGN INPUT</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="preview-footer">
+
+                    <span>
+                        <i class="fa-solid fa-circle-nodes"></i>
+                        AI VISUAL ENGINE
+                    </span>
+
+                    <span>TEXORA 2050</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION SECTION -->
+        <section class="designer-information">
+
+
+            <div>
+
+                <i class="fa-solid fa-palette"></i>
+
+                <div>
+
+                    <h3>Creative Freedom</h3>
+
+                    <p>
+                        Explore colours, fabrics and styles.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <i class="fa-solid fa-microchip"></i>
+
+                <div>
+
+                    <h3>AI Intelligence</h3>
+
+                    <p>
+                        Turn design ideas into visual concepts.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <i class="fa-solid fa-gem"></i>
+
+                <div>
+
+                    <h3>Pakistani Fashion</h3>
+
+                    <p>
+                        Create traditional and modern outfits.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MAIN FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-brand">
+
+            <h2>TEXORA<span></span></h2>
+
+            <p>Beyond Fabric. Beyond Imagination.</p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 TEXORA 2050. All Rights Reserved.</p>
+
+            <span>THE FUTURE OF FABRIC</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- GLOBAL JAVASCRIPT -->
+    <script src="js/app.js" defer></script>
+
+    <script src="js/ether-global.js" defer></script>
+
+    <script src="js/ai-designer.js" defer></script>
+
+</body>
+
+</html>

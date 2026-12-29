@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEXORA 2050 | Smart Tailoring Studio</title>
+
+    <meta name="description"
+        content="TEXORA 2050 Intelligent Tailoring Studio — Smart Fabric Cutting, Custom Stitching and Live Production Tracking.">
+
+    <meta name="theme-color" content="#39294F">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- SHARED TEXORA STYLES -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- PAGE STYLES -->
+    <link rel="stylesheet" href="stylesheet/tailoring.css">
+
+    <!-- ETHER GLOBAL -->
+    <link rel="stylesheet" href="stylesheet/ether-global.css">
+
+    <!-- THREE.JS IMPORT MAP -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+            }
+        }
+    </script>
+
+</head>
+
+<body class="tailoring-page">
+
+    <!-- =========================================
+         TEXORA HUD BACKGROUND
+    ========================================== -->
+
+    <div class="hud-background" aria-hidden="true">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-orbit orbit-one"></div>
+        <div class="hud-orbit orbit-two"></div>
+
+        <div class="hud-glow glow-one"></div>
+        <div class="hud-glow glow-two"></div>
+
+    </div>
+
+
+    <!-- =========================================
+         ANNOUNCEMENT BAR
+    ========================================== -->
+
+    <div class="announcement-bar">
+
+        <span class="status-dot"></span>
+
+        <p>
+            TEXORA INTELLIGENCE SYSTEM
+            <span>|</span>
+            THE FUTURE OF TEXTILE IS HERE
+        </p>
+
+        <span class="system-version">
+            SYSTEM 2050.01
+        </span>
+
+    </div>
+
+
+    <!-- =========================================
+         MAIN HEADER
+    ========================================== -->
+
+    <header class="main-header">
+
+        <div class="logo-area">
+
+            <a href="index.html" class="logo-symbol"
+                aria-label="TEXORA Home">
+
+                <i class="fa-solid fa-layer-group"></i>
+
+            </a>
+
+            <div class="logo-text">
+
+                <h1>TEXORA<span></span></h1>
+
+                <p>BEYOND FABRIC</p>
+
+            </div>
+
+        </div>
+
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="shop.html">
+                Explore Fabrics
+            </a>
+
+            <a href="ai-designer.html">
+                AI Studio
+            </a>
+
+            <a href="tailoring.html" class="active">
+                Smart Tailoring
+            </a>
+
+            <a href="ecosystem.html">
+                Ecosystem
+            </a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <a href="cart.html" class="icon-button"
+                aria-label="Shopping Cart">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+            </a>
+
+            <a href="my-account.html" class="dashboard-button">
+
+                <i class="fa-regular fa-user"></i>
+
+                <span>My Space</span>
+
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                type="button" aria-label="Open navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="tailoring-container">
+
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section class="tailoring-hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+
+                    <span></span>
+
+                    TEXORA INTELLIGENT TAILORING TECHNOLOGY
+
+                </div>
+
+
+                <h1>
+
+                    The Future of
+
+                    <span>Perfect Stitching.</span>
+
+                </h1>
+
+
+                <p>
+
+                    Transform your selected fabrics into perfectly
+                    tailored outfits with intelligent measurements,
+                    smart cutting and precision stitching.
+
+                </p>
+
+
+                <div class="hero-actions">
+
+                    <a href="#tailoringWorkspace"
+                        class="primary-button">
+
+                        START DESIGNING
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <a href="shop.html"
+                        class="secondary-button">
+
+                        EXPLORE FABRICS
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO VISUAL -->
+
+            <div class="hero-visual">
+
+                <div class="tailoring-orb">
+
+                    <div class="orb-ring ring-one"></div>
+
+                    <div class="orb-ring ring-two"></div>
+
+
+                    <div class="orb-core">
+
+                        <i class="fa-solid fa-shirt"></i>
+
+                    </div>
+
+
+                    <span class="orb-label">
+                        SMART COUTURE
+                    </span>
+
+                </div>
+
+
+                <div class="floating-data data-one">
+
+                    <span>FABRIC PRECISION</span>
+
+                    <strong>ACTIVE</strong>
+
+                </div>
+
+
+                <div class="floating-data data-two">
+
+                    <span>ETHER INTELLIGENCE</span>
+
+                    <strong>ONLINE</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SYSTEM OVERVIEW
+        ====================================== -->
+
+        <section class="system-overview">
+
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-scissors"></i>
+
+                <div>
+
+                    <span>SMART CUTTING</span>
+
+                    <strong>Precision System</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-ruler-combined"></i>
+
+                <div>
+
+                    <span>MEASUREMENTS</span>
+
+                    <strong>Custom Fit</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-shirt"></i>
+
+                <div>
+
+                    <span>STITCHING</span>
+
+                    <strong>Smart Couture</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="overview-card">
+
+                <i class="fa-solid fa-microchip"></i>
+
+                <div>
+
+                    <span>ETHER AI</span>
+
+                    <strong>Intelligence Ready</strong>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =====================================
+             TAILORING WORKSPACE
+        ====================================== -->
+
+        <section class="tailoring-workspace"
+            id="tailoringWorkspace">
+
+
+            <div class="section-heading">
+
+                <span>01 / CREATE YOUR OUTFIT</span>
+
+                <h2>Smart Tailoring Workspace</h2>
+
+                <p>
+
+                    Configure your fabric, measurements
+                    and stitching requirements.
+
+                </p>
+
+            </div>
+
+
+            <div class="workspace-grid">
+
+
+                <!-- FABRIC SELECTION -->
+
+                <div class="workspace-card">
+
+                    <div class="card-heading">
+
+                        <span class="step-number">01</span>
+
+                        <h3>Fabric Selection</h3>
+
+                    </div>
+
+
+                    <label for="fabricCategory">
+                        Fabric Category
+                    </label>
+
+                    <select id="fabricCategory">
+
+                        <option value="">
+                            Select Fabric Category
+                        </option>
+
+                        <option value="lawn">Lawn</option>
+
+                        <option value="silk">Silk</option>
+
+                        <option value="chiffon">Chiffon</option>
+
+                        <option value="cotton">Cotton</option>
+
+                        <option value="bridal">Bridal</option>
+
+                        <option value="organza">Organza</option>
+
+                        <option value="velvet">Velvet</option>
+
+                        <option value="linen">Linen</option>
+
+                        <option value="khaddar">Khaddar</option>
+
+                    </select>
+
+
+                    <label for="fabricMeters">
+                        Available Fabric (Meters)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="fabricMeters"
+                        min="0.5"
+                        step="0.5"
+                        placeholder="Enter fabric meters">
+
+
+                    <label for="fabricDesign">
+                        Outfit Design
+                    </label>
+
+                    <select id="fabricDesign">
+
+                        <option value="">
+                            Select Outfit Design
+                        </option>
+
+                        <option value="simple">
+                            Simple Shalwar Kameez
+                        </option>
+
+                        <option value="formal">
+                            Formal Suit
+                        </option>
+
+                        <option value="embroidered">
+                            Embroidered Suit
+                        </option>
+
+                        <option value="bridal">
+                            Bridal Outfit
+                        </option>
+
+                        <option value="custom">
+                            Custom Design
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- BODY MEASUREMENTS -->
+
+                <div class="workspace-card">
+
+                    <div class="card-heading">
+
+                        <span class="step-number">02</span>
+
+                        <h3>Body Measurements</h3>
+
+                    </div>
+
+
+                    <div class="measurement-grid">
+
+
+                        <div>
+
+                            <label for="chest">
+                                Chest (Inches)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="chest"
+                                min="1"
+                                placeholder="Chest">
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="waist">
+                                Waist (Inches)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="waist"
+                                min="1"
+                                placeholder="Waist">
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="shoulder">
+                                Shoulder (Inches)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="shoulder"
+                                min="1"
+                                placeholder="Shoulder">
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="sleeve">
+                                Sleeve (Inches)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="sleeve"
+                                min="1"
+                                placeholder="Sleeve">
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="length">
+                                Shirt Length (Inches)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="length"
+                                min="1"
+                                placeholder="Length">
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="trouser">
+                                Trouser Length (Inches)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="trouser"
+                                min="1"
+                                placeholder="Trouser">
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- STITCHING PREFERENCES -->
+
+                <div class="workspace-card">
+
+                    <div class="card-heading">
+
+                        <span class="step-number">03</span>
+
+                        <h3>Stitching Preferences</h3>
+
+                    </div>
+
+
+                    <label for="stitchingType">
+                        Stitching Style
+                    </label>
+
+                    <select id="stitchingType">
+
+                        <option value="standard">
+                            Standard Stitching
+                        </option>
+
+                        <option value="premium">
+                            Premium Stitching
+                        </option>
+
+                        <option value="luxury">
+                            Luxury Couture
+                        </option>
+
+                        <option value="bridal">
+                            Bridal Stitching
+                        </option>
+
+                    </select>
+
+
+                    <label for="deliveryType">
+                        Delivery Preference
+                    </label>
+
+                    <select id="deliveryType">
+
+                        <option value="standard">
+                            Standard Delivery
+                        </option>
+
+                        <option value="express">
+                            Express Delivery
+                        </option>
+
+                    </select>
+
+
+                    <label for="tailoringNotes">
+                        Special Instructions
+                    </label>
+
+                    <textarea
+                        id="tailoringNotes"
+                        rows="4"
+                        placeholder="Describe your design requirements..."></textarea>
+
+                </div>
+
+
+                <!-- FABRIC CALCULATOR -->
+
+                <div class="workspace-card calculator-card">
+
+                    <div class="card-heading">
+
+                        <span class="step-number">04</span>
+
+                        <h3>Fabric Intelligence</h3>
+
+                    </div>
+
+
+                    <div class="calculator-display">
+
+                        <span>ESTIMATED SUITS</span>
+
+                        <strong id="estimatedSuits">--</strong>
+
+                        <small>
+                            Approximately 4.5 meters per suit
+                        </small>
+
+                    </div>
+
+
+                    <div class="calculator-details">
+
+                        <div>
+
+                            <span>Available Fabric</span>
+
+                            <strong id="availableMeters">
+                                0 m
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Estimated Used</span>
+
+                            <strong id="usedMeters">
+                                0 m
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Remaining Fabric</span>
+
+                            <strong id="remainingMeters">
+                                0 m
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="calculateTailoring"
+                        class="primary-button full-button">
+
+                        <i class="fa-solid fa-calculator"></i>
+
+                        ANALYZE FABRIC
+
+                    </button>
+
+
+                    <div id="tailoringResult"
+                        class="calculator-result"
+                        aria-live="polite">
+
+                        Your fabric analysis will appear here.
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- SUBMIT ORDER -->
+
+            <div class="tailoring-submit">
+
+
+                <div class="submit-information">
+
+                    <span>READY FOR YOUR NEXT CREATION?</span>
+
+                    <h3>Bring Your Design to Life.</h3>
+
+                    <p>
+
+                        Confirm your fabric, measurements and stitching
+                        preferences before submitting your order.
+
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="submitTailoringOrder"
+                    class="primary-button submit-tailoring-btn">
+
+                    SUBMIT TAILORING ORDER
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =====================================
+             PRODUCTION TRACKING
+        ====================================== -->
+
+        <section class="production-section"
+            id="productionTracking">
+
+
+            <div class="production-heading">
+
+                <span class="section-eyebrow">
+                    TEXORA INTELLIGENT MANUFACTURING
+                </span>
+
+                <h2>Live Production Studio</h2>
+
+                <p>
+                    Watch your fabric transform into a finished outfit.
+                </p>
+
+            </div>
+
+
+            <!-- PRODUCTION STATUS -->
+
+            <div class="production-status-bar">
+
+                <div>
+
+                    <span class="status-label">
+                        CURRENT STAGE
+                    </span>
+
+                    <h3 id="productionCurrentStage">
+                        Fabric Inspection
+                    </h3>
+
+                    <p id="productionStageDescription">
+
+                        Inspecting fabric quality and measurements.
+
+                    </p>
+
+                </div>
+
+
+                <div class="production-live-indicator">
+
+                    <span class="live-dot"></span>
+
+                    LIVE PRODUCTION
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO AND 3D WORKSPACE -->
+
+            <div class="factory-visual-workspace">
+
+
+                <div class="factory-video-panel">
+
+    <div class="visual-panel-heading">
+        <div>
+            <span class="panel-number">01 / LIVE FACTORY</span>
+            <h3>Smart Production Visualization</h3>
+        </div>
+
+        <span class="visual-live-tag">
+            <span class="status-dot"></span>
+            LIVE SYSTEM
+        </span>
+    </div>
+
+    <div class="factory-animation" id="factoryAnimation">
+
+        <div class="factory-animation-grid"></div>
+
+        <div class="factory-animation-content">
+
+            <div class="factory-stage-icon" id="factoryStageIcon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <span class="factory-stage-label">
+                TEXORA AUTOMATED FACTORY
+            </span>
+
+            <h3 id="factoryAnimationTitle">
+                Fabric Inspection
+            </h3>
+
+            <p id="factoryAnimationDescription">
+                Scanning fabric quality and texture.
+            </p>
+
+            <div class="factory-machine">
+
+                <div class="machine-top"></div>
+
+                <div class="machine-body">
+                    <div class="machine-light"></div>
+                    <div class="machine-needle"></div>
+                </div>
+
+                <div class="machine-fabric"></div>
+
+                <div class="machine-base"></div>
+
+            </div>
+
+            <div class="factory-scanner"></div>
+
+            <div class="factory-animation-status">
+                <span class="status-dot"></span>
+                PRODUCTION SYSTEM ACTIVE
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="video-caption">
+        <span>FACTORY SIMULATION</span>
+        <span id="videoStageName">Fabric Inspection Process</span>
+    </div>
+
+</div>
+
+
+                <!-- INTERACTIVE 3D FACTORY -->
+
+                <div class="factory-3d-panel">
+
+
+                    <div class="visual-panel-heading">
+
+                        <div>
+
+                            <span class="panel-number">02</span>
+
+                            <h3>Interactive 3D Factory</h3>
+
+                        </div>
+
+                        <span class="visual-3d-tag">
+                            3D SIMULATION
+                        </span>
+
+                    </div>
+
+
+                    <div
+                        id="production3DScene"
+                        class="production-3d-scene">
+
+
+                        <div class="three-loading"
+                            id="threeLoading">
+
+                            <div class="loading-spinner"></div>
+
+                            <p>
+                                Initializing 3D Factory...
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="three-instructions">
+
+                        <span>
+
+                            <i class="fa-solid fa-rotate"></i>
+
+                            Drag to rotate
+
+                        </span>
+
+
+                        <span>
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                            Scroll to zoom
+
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- LIVE TIMER -->
+
+            <div class="production-timer-panel">
+
+
+                <div class="timer-information">
+
+                    <span class="timer-label">
+                        STAGE TIME REMAINING
+                    </span>
+
+                    <h2 id="productionTimer">
+                        10:00
+                    </h2>
+
+                    <p>
+                        Estimated time for current production stage
+                    </p>
+
+                </div>
+
+
+                <div class="timer-progress-area">
+
+
+                    <div class="timer-progress-details">
+
+                        <span>STAGE PROGRESS</span>
+
+                        <strong id="productionProgressText">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="timer-progress-track">
+
+                        <div
+                            id="productionProgressFill"
+                            class="timer-progress-fill">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="timer-time-details">
+
+                        <span id="productionElapsed">
+                            Elapsed: 00:00
+                        </span>
+
+                        <span id="productionDuration">
+                            Total: 10 min
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- PRODUCTION CONTROLS -->
+
+            <div class="production-controls">
+
+
+                <button
+                    type="button"
+                    id="productionPause"
+                    class="production-control-btn">
+
+                    <i class="fa-solid fa-pause"></i>
+
+                    Pause Demo
+
+                </button>
+
+
+                <button
+                    type="button"
+                    id="productionResume"
+                    class="production-control-btn">
+
+                    <i class="fa-solid fa-play"></i>
+
+                    Resume Demo
+
+                </button>
+
+
+                <button
+                    type="button"
+                    id="productionNext"
+                    class="production-next-btn">
+
+                    Next Stage
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+            </div>
+
+
+            <!-- PRODUCTION TIMELINE -->
+
+            <div class="production-timeline-section">
+
+
+                <div class="timeline-heading">
+
+                    <div>
+
+                        <span class="section-eyebrow">
+                            MANUFACTURING JOURNEY
+                        </span>
+
+                        <h3>Production Timeline</h3>
+
+                    </div>
+
+
+                    <span id="productionStageCount">
+                        Stage 1 of 6
+                    </span>
+
+                </div>
+
+
+                <div class="production-timeline"
+                    id="productionTimeline">
+
+
+                    <div class="timeline-step active"
+                        data-stage="0">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                        </div>
+
+                        <h4>Fabric Inspection</h4>
+
+                        <span>10 Minutes</span>
+
+                        <small class="stage-status">
+                            In Progress
+                        </small>
+
+                    </div>
+
+
+                    <div class="timeline-step"
+                        data-stage="1">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-scissors"></i>
+
+                        </div>
+
+                        <h4>Fabric Cutting</h4>
+
+                        <span>30 Minutes</span>
+
+                        <small class="stage-status">
+                            Waiting
+                        </small>
+
+                    </div>
+
+
+                    <div class="timeline-step"
+                        data-stage="2">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-shirt"></i>
+
+                        </div>
+
+                        <h4>Stitching</h4>
+
+                        <span>120 Minutes</span>
+
+                        <small class="stage-status">
+                            Waiting
+                        </small>
+
+                    </div>
+
+
+                    <div class="timeline-step"
+                        data-stage="3">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-clipboard-check"></i>
+
+                        </div>
+
+                        <h4>Quality Check</h4>
+
+                        <span>20 Minutes</span>
+
+                        <small class="stage-status">
+                            Waiting
+                        </small>
+
+                    </div>
+
+
+                    <div class="timeline-step"
+                        data-stage="4">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-box"></i>
+
+                        </div>
+
+                        <h4>Packaging</h4>
+
+                        <span>15 Minutes</span>
+
+                        <small class="stage-status">
+                            Waiting
+                        </small>
+
+                    </div>
+
+
+                    <div class="timeline-step"
+                        data-stage="5">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-truck-fast"></i>
+
+                        </div>
+
+                        <h4>Delivery</h4>
+
+                        <span>Location Based</span>
+
+                        <small class="stage-status">
+                            Waiting
+                        </small>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ORDER DETAILS -->
+
+            <div class="production-order-details">
+
+
+                <div>
+
+                    <span>ORDER ID</span>
+
+                    <strong id="productionOrderID">
+                        TXR-PENDING
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>FABRIC</span>
+
+                    <strong id="productionFabric">
+                        Not Selected
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>LAST UPDATED</span>
+
+                    <strong id="productionUpdated">
+                        Just Now
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- PRODUCTION ACTIVITY -->
+
+            <div class="production-activity">
+
+
+                <h3>
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    Production Activity
+
+                </h3>
+
+
+                <div id="productionActivityLog">
+
+                    <div class="production-empty">
+
+                        Production activity will appear here.
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         TEXORA FOOTER
+    ========================================== -->
+
+    <footer class="main-footer">
+
+
+        <div class="footer-brand">
+
+            <h2>TEXORA<span></span></h2>
+
+            <p>
+                Beyond Fabric. Beyond Imagination.
+            </p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 TEXORA 2050. All Rights Reserved.
+            </p>
+
+            <span>
+                THE FUTURE OF FABRIC
+            </span>
+
+        </div>
+
+
+    </footer>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <!-- GLOBAL WEBSITE -->
+    <script src="js/app.js" defer></script>
+
+    <!-- TAILORING CALCULATOR AND ORDER -->
+    <script src="js/tailoring.js" defer></script>
+
+    <!-- PRODUCTION TRACKING -->
+    <script src="js/tailoring-production.js" defer></script>
+
+    <!-- ETHER GLOBAL ASSISTANT -->
+    <script src="js/ether-global.js" defer></script>
+
+    <!-- INTERACTIVE THREE.JS FACTORY -->
+    <script type="module" src="js/tailoring-3d.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#FAF9FF">
+
+    <meta name="description"
+        content="TEXORA 2050 Threadverse Identity Verification System. Secure your digital textile identity.">
+
+    <title>TEXORA 2050 | Threadverse Identity Verification</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- GLOBAL CSS - HOME PAGE DESIGN -->
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- IDENTITY PAGE CSS -->
+    <link rel="stylesheet" href="stylesheet/verify-identity.css">
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- IDENTITY JAVASCRIPT -->
+    <script src="js/verify-identity.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         TEXORA 2050 — HOME PAGE HUD BACKGROUND
+    ========================================== -->
+
+    <div class="hud-background">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+        <div class="hud-glow glow-two"></div>
+
+        <div class="auth-radar radar-one"></div>
+        <div class="auth-radar radar-two"></div>
+
+        <span class="hud-cross cross-one">+</span>
+        <span class="hud-cross cross-two">+</span>
+        <span class="hud-cross cross-three">+</span>
+
+        <span class="hud-particle" style="top:20%;left:25%;"></span>
+        <span class="hud-particle" style="top:65%;left:75%;"></span>
+        <span class="hud-particle" style="top:45%;left:55%;"></span>
+        <span class="hud-particle" style="top:80%;left:15%;"></span>
+
+    </div>
+
+
+    <!-- =========================================
+         ANNOUNCEMENT BAR — HOME PAGE STYLE
+    ========================================== -->
+
+    <div class="announcement-bar">
+
+        <div class="announcement-content">
+
+            <span class="announcement-status"></span>
+
+            <span>WELCOME TO THE FUTURE OF TEXTILES</span>
+
+            <span class="announcement-version">SYSTEM 2050.01</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         MAIN HEADER — SAME HOME PAGE STRUCTURE
+    ========================================== -->
+
+    <header class="main-header">
+
+        <!-- BRAND -->
+        <!-- TEXORA 2050 — ORIGINAL HOME PAGE LOGO -->
+
+<a href="index.html" class="logo-area">
+
+    <div class="logo-symbol">
+        <i class="fa-solid fa-layer-group"></i>
+    </div>
+
+    <div class="logo-text">
+
+        <h1>TEXORA<span></span></h1>
+
+        <p>BEYOND FABRIC</p>
+
+    </div>
+
+</a>
+
+        <!-- HEADER ACTIONS -->
+        <div class="header-actions">
+
+            <a href="auth.html" class="dashboard-button active">
+
+                <i class="fa-regular fa-user"></i>
+
+                My Account
+
+            </a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         IDENTITY VERIFICATION MAIN CONTENT
+    ========================================== -->
+
+    <main class="identity-layout">
+
+
+        <!-- LEFT INFORMATION PANEL -->
+        <section class="identity-info">
+
+            <div class="eyebrow">
+
+                <span></span>
+
+                THREADVERSE SECURITY PROTOCOL
+
+            </div>
+
+
+            <h1>
+                Your Identity.<br>
+                <span>Your Universe.</span>
+            </h1>
+
+
+            <p>
+                One final synchronization is required
+                to activate your TEXORA digital identity.
+                Complete both security challenges to continue.
+            </p>
+
+
+            <!-- VERIFICATION STEPS -->
+            <div class="verification-steps">
+
+
+                <div class="step completed">
+
+                    <span>01</span>
+
+                    <div>
+                        <strong>Email Verification</strong>
+                        <small>Completed successfully</small>
+                    </div>
+
+                    <b>✓</b>
+
+                </div>
+
+
+                <div class="step active">
+
+                    <span>02</span>
+
+                    <div>
+                        <strong>Orbital Verification</strong>
+                        <small>Awaiting synchronization</small>
+                    </div>
+
+                    <b>●</b>
+
+                </div>
+
+
+                <div class="step">
+
+                    <span>03</span>
+
+                    <div>
+                        <strong>Prismatic Verification</strong>
+                        <small>Awaiting color sequence</small>
+                    </div>
+
+                    <b>○</b>
+
+                </div>
+
+
+                <div class="step">
+
+                    <span>04</span>
+
+                    <div>
+                        <strong>Identity Activation</strong>
+                        <small>Pending</small>
+                    </div>
+
+                    <b>○</b>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- SECURITY INFORMATION -->
+            <div class="security-information">
+
+                <span class="security-icon">✧</span>
+
+                <div>
+
+                    <strong>THREADVERSE PROTECTION</strong>
+
+                    <small>
+                        Multi-stage identity verification protocol.
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             RIGHT VERIFICATION PANEL
+        ====================================== -->
+
+        <section class="orbital-panel">
+
+
+            <!-- PANEL HEADER -->
+            <div class="panel-heading">
+
+                <span>THREADVERSE INTERFACE</span>
+
+                <span>TXR / 2050</span>
+
+            </div>
+
+
+
+            <!-- =================================
+                 STAGE 01 — ORBITAL VERIFICATION
+            ================================== -->
+
+            <div class="universe" id="universe">
+
+
+                <div class="orbit orbit-one">
+
+                    <span class="orbit-target"></span>
+
+                    <span class="orbit-particle particle-one"></span>
+
+                </div>
+
+
+                <div class="orbit orbit-two">
+
+                    <span class="orbit-particle particle-two"></span>
+
+                </div>
+
+
+                <div class="orbit orbit-three">
+
+                    <span class="orbit-particle particle-three"></span>
+
+                </div>
+
+
+                <div class="orbit orbit-four">
+
+                    <span class="orbit-particle particle-four"></span>
+
+                </div>
+
+
+                <div class="core-glow"></div>
+
+
+                <!-- THREADVERSE CORE -->
+                <div class="thread-sphere">
+
+                    <div class="sphere-lines"></div>
+
+                    <div class="sphere-light"></div>
+
+                    <div class="sphere-label">
+
+                        <strong>TXR</strong>
+
+                        <small>IDENTITY CORE</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MOVING ORBIT SIGNAL -->
+                <div class="orbit-signal" id="orbitSignal"></div>
+
+
+            </div>
+
+
+
+            <!-- ORBITAL INFORMATION -->
+            <div class="sync-information" id="syncInformation">
+
+
+                <div class="sync-heading">
+
+                    <span class="live-dot"></span>
+
+                    LIVE ORBIT SYNCHRONIZATION
+
+                </div>
+
+
+                <h2 id="syncTitle">
+                    Synchronize Your Orbit
+                </h2>
+
+
+                <p id="syncDescription">
+                    Press the button when the moving signal
+                    aligns with the golden target.
+                </p>
+
+
+                <!-- PROGRESS -->
+                <div class="sync-meter">
+
+                    <div id="syncMeter"></div>
+
+                </div>
+
+
+                <!-- BUTTON -->
+                <button id="syncButton" type="button">
+
+                    SYNCHRONIZE ORBIT
+
+                    <span>↗</span>
+
+                </button>
+
+
+                <!-- MESSAGE -->
+                <div id="identityMessage" aria-live="polite">
+
+                    SYSTEM WAITING FOR USER INPUT
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================
+                 STAGE 02 — PRISMATIC VERIFICATION
+            ================================== -->
+
+            <div class="matrix-verification"
+                id="matrixVerification"
+                hidden>
+
+
+                <div class="sync-heading">
+
+                    <span class="live-dot"></span>
+
+                    PRISMATIC SECURITY CHALLENGE
+
+                </div>
+
+
+                <div class="matrix-heading">
+
+                    <span class="matrix-symbol">✧</span>
+
+                    <h2>Decode The Color Matrix</h2>
+
+                </div>
+
+
+                <p id="matrixDescription">
+
+                    Observe the illuminated color sequence.
+                    Memorize its order and reproduce it correctly.
+
+                </p>
+
+
+                <!-- COLOR MATRIX -->
+                <div class="color-matrix" id="colorMatrix">
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="0" aria-label="Matrix cell 1"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="1" aria-label="Matrix cell 2"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="2" aria-label="Matrix cell 3"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="3" aria-label="Matrix cell 4"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="4" aria-label="Matrix cell 5"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="5" aria-label="Matrix cell 6"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="6" aria-label="Matrix cell 7"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="7" aria-label="Matrix cell 8"></button>
+
+                    <button class="matrix-cell" type="button"
+                        data-cell="8" aria-label="Matrix cell 9"></button>
+
+                </div>
+
+
+
+                <!-- MATRIX PROGRESS -->
+                <div class="matrix-progress">
+
+                    <div class="matrix-progress-track">
+
+                        <div id="matrixProgressBar"></div>
+
+                    </div>
+
+                    <span id="matrixProgress">0 / 4</span>
+
+                </div>
+
+
+
+                <!-- MATRIX STATUS -->
+                <div id="matrixStatus" aria-live="polite">
+
+                    WAITING FOR COLOR SEQUENCE
+
+                </div>
+
+
+
+                <!-- MATRIX BUTTON -->
+                <button
+                    id="matrixStartButton"
+                    class="matrix-start-button"
+                    type="button">
+
+                    START COLOR CHALLENGE
+
+                    <span>↗</span>
+
+                </button>
+
+
+
+                <!-- MATRIX MESSAGE -->
+                <div id="matrixMessage" aria-live="polite"></div>
+
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER — SAME HOME PAGE STRUCTURE
+    ========================================== -->
+
+    <footer class="main-footer">
+
+
+        <div class="footer-brand">
+
+            <h2>TEXORA<span></span></h2>
+
+            <p>
+                Beyond Fabric. Beyond Imagination.
+            </p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>© 2026 TEXORA 2050. All Rights Reserved.</span>
+
+            <span>THREADVERSE <span>IDENTITY PROTOCOL</span></span>
+
+            <span>SECURE EXPERIENCE</span>
+
+        </div>
+
+
+    </footer>
+
+
+    <!-- HOME PAGE NAVIGATION SCRIPT -->
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const menuToggle = document.getElementById("menuToggle");
+            const navigation = document.getElementById("navigation");
+
+            if (menuToggle && navigation) {
+
+                menuToggle.addEventListener("click", function () {
+
+                    navigation.classList.toggle("show");
+
+                });
+
+            }
+
+        });
+
+    </script>
+
+
+</body>
+</html>

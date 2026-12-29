@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#FAF9FF">
+
+    <meta name="description"
+        content="TEXORA 2050 Advanced Admin Intelligence and Ecosystem Control Center.">
+
+    <title>TEXORA 2050 | Admin Intelligence</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- GLOBAL STYLES -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- ADMIN STYLES -->
+    <link rel="stylesheet" href="stylesheet/admin-intelligence.css">
+
+    <!-- SUPABASE LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- ADMIN DASHBOARD -->
+<script src="js/admin-intelligence.js" defer></script>
+</head>
+
+<body class="admin-intelligence-page">
+
+    <!-- =====================================
+         HUD BACKGROUND
+    ====================================== -->
+
+    <div class="hud-background">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+
+        <div class="hud-glow glow-two"></div>
+
+        <div class="hud-orbit orbit-one"></div>
+
+        <div class="hud-orbit orbit-two"></div>
+
+    </div>
+
+
+    <!-- =====================================
+         DASHBOARD LAYOUT
+    ====================================== -->
+
+    <div class="dashboard-layout">
+
+
+        <!-- =====================================
+             SIDEBAR
+        ====================================== -->
+
+        <aside class="sidebar">
+
+            <!-- TEXORA LOGO -->
+
+            <a href="index.html" class="brand logo-area">
+
+                <span class="brand-icon logo-symbol">
+                    <i class="fa-solid fa-shirt"></i>
+                </span>
+
+                <span class="brand-text logo-text">
+
+                    <h1>TEXORA <span></span></h1>
+
+                    <p>BEYOND FABRIC. BEYOND IMAGINATION.</p>
+
+                </span>
+
+            </a>
+
+
+            <div class="sidebar-divider"></div>
+
+
+            <div class="sidebar-label">
+                ADMIN CONTROL CENTER
+            </div>
+
+
+            <!-- SIDEBAR NAVIGATION -->
+
+            <nav class="side-nav">
+
+                <a href="#overview" class="active">
+
+                    <i class="fa-solid fa-chart-pie"></i>
+
+                    <span>Overview</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#users">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>User Intelligence</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#shopkeepers">
+
+                    <i class="fa-solid fa-store"></i>
+
+                    <span>Shopkeeper Management</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#marketplace">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    <span>Marketplace Control</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#orders">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span>Order Intelligence</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#production">
+
+                    <i class="fa-solid fa-industry"></i>
+
+                    <span>Production Monitoring</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#finance">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    <span>Financial Intelligence</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#analytics">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    <span>System Analytics</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#notifications">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span>Notifications</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+
+                <a href="#settings">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Admin Settings</span>
+
+                    <i class="fa-solid fa-angle-right nav-arrow"></i>
+
+                </a>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-system-card">
+
+                    <span class="system-indicator"></span>
+
+                    <div>
+
+                        <strong>SYSTEM ONLINE</strong>
+
+                        <small>Admin network active</small>
+
+                    </div>
+
+                </div>
+
+
+                <a href="ecosystem.html">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Ecosystem
+
+                </a>
+
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Home Page
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================
+             MAIN DASHBOARD
+        ====================================== -->
+
+        <main class="dashboard-main">
+
+
+            <!-- =====================================
+                 TOP HEADER
+            ====================================== -->
+
+            <header class="topbar">
+
+
+                <a href="index.html" class="topbar-logo logo-area">
+
+                    <span class="logo-symbol">
+
+                        <i class="fa-solid fa-shirt"></i>
+
+                    </span>
+
+
+                    <span class="logo-text">
+
+                        <h1>TEXORA <span></span></h1>
+
+                        <p>BEYOND FABRIC. BEYOND IMAGINATION.</p>
+
+                    </span>
+
+                </a>
+
+
+
+                <div class="topbar-heading">
+
+                    <span class="eyebrow">
+                        CENTRAL ECOSYSTEM / 2050
+                    </span>
+
+                    <h2>
+                        Admin <span>Intelligence</span>
+                    </h2>
+
+                    <p>
+                        Advanced Ecosystem Management System
+                    </p>
+
+                </div>
+
+
+
+                <div class="topbar-right">
+
+                    <div class="live-indicator">
+
+                        <span></span>
+
+                        LIVE SYSTEM
+
+                    </div>
+
+
+                    <button class="notification-button" type="button"
+                        aria-label="Notifications">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span class="notification-count" id="notificationCount">
+                            0
+                        </span>
+
+                    </button>
+
+
+                    <div class="profile-icon">
+
+                        <i class="fa-solid fa-user-shield"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =====================================
+                 OVERVIEW
+            ====================================== -->
+
+            <section class="admin-section" id="overview">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            01 / CONTROL OVERVIEW
+                        </span>
+
+                        <h2>
+                            Ecosystem <span>Overview</span>
+                        </h2>
+
+                        <p>
+                            Monitor and manage the complete TEXORA network.
+                        </p>
+
+                    </div>
+
+
+                    <div class="system-status">
+
+                        <span class="system-indicator"></span>
+
+                        ALL SYSTEMS OPERATIONAL
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- WELCOME PANEL -->
+
+                <div class="welcome-panel">
+
+                    <div class="welcome-content">
+
+                        <span class="welcome-tag">
+                            TEXORA CENTRAL COMMAND
+                        </span>
+
+                        <h2>
+                            Welcome to the
+                            <span>Intelligence Center</span>
+                        </h2>
+
+                        <p>
+                            Your central command interface for managing
+                            customers, shopkeepers, marketplace, production
+                            and business operations.
+                        </p>
+
+                        <div class="welcome-actions">
+
+                            <a href="#users" class="primary-button">
+                                Manage Users
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                            <a href="#analytics" class="secondary-button">
+                                View Analytics
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="welcome-visual">
+
+                        <div class="admin-orbit">
+
+                            <div class="orbit-ring ring-one"></div>
+
+                            <div class="orbit-ring ring-two"></div>
+
+                            <div class="orbit-center">
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- STATISTICS -->
+
+                <div class="stats-grid">
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <span>TOTAL USERS</span>
+
+                        <h3 id="totalUsers">0</h3>
+
+                        <small>Registered platform users</small>
+
+                    </article>
+                    <article class="stat-card">
+
+    <div class="stat-icon">
+        <i class="fa-solid fa-ruler-combined"></i>
+    </div>
+
+    <span>FABRIC METERS SOLD</span>
+
+    <h3 id="totalMeters">0</h3>
+
+    <small>Total fabric meters ordered</small>
+
+</article>
+
+
+<article class="stat-card">
+
+    <div class="stat-icon">
+        <i class="fa-solid fa-calendar-day"></i>
+    </div>
+
+    <span>TODAY'S ORDERS</span>
+
+    <h3 id="todayOrders">0</h3>
+
+    <small>Orders received today</small>
+
+</article>
+
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+
+                        <span>SHOPKEEPERS</span>
+
+                        <h3 id="totalShopkeepers">0</h3>
+
+                        <small>Registered business accounts</small>
+
+                    </article>
+
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-box"></i>
+                        </div>
+
+                        <span>TOTAL PRODUCTS</span>
+
+                        <h3 id="totalProducts">0</h3>
+
+                        <small>Marketplace inventory</small>
+
+                    </article>
+
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+
+                        <span>TOTAL ORDERS</span>
+
+                        <h3 id="totalOrders">0</h3>
+
+                        <small>Platform order activity</small>
+
+                    </article>
+
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+
+                        <span>TOTAL REVENUE</span>
+
+                        <h3 id="totalRevenue">Rs. 0</h3>
+
+                        <small>Recorded platform revenue</small>
+
+                    </article>
+
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-industry"></i>
+                        </div>
+
+                        <span>ACTIVE PRODUCTION</span>
+
+                        <h3 id="activeProduction">0</h3>
+
+                        <small>Production operations</small>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 USER INTELLIGENCE
+            ====================================== -->
+
+            <section class="admin-section" id="users">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">02 / USER NETWORK</span>
+
+                        <h2>User <span>Intelligence</span></h2>
+
+                        <p>Monitor and manage platform customer accounts.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>Registered Users</h3>
+
+                        <span class="panel-badge">USER DATABASE</span>
+
+                    </div>
+
+
+                    <div class="table-responsive">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>User</th>
+                                    <th>Email</th>
+                                    <th>Registration</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="usersTable">
+
+                                <tr>
+                                    <td colspan="5">
+                                        Loading user records...
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 SHOPKEEPER MANAGEMENT
+            ====================================== -->
+
+            <section class="admin-section" id="shopkeepers">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">03 / BUSINESS NETWORK</span>
+
+                        <h2>Shopkeeper <span>Management</span></h2>
+
+                        <p>Manage shopkeeper registrations and business accounts.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>Shopkeeper Accounts</h3>
+
+                        <span class="panel-badge">BUSINESS DATABASE</span>
+
+                    </div>
+
+
+                    <div class="table-responsive">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>Shopkeeper</th>
+                                    <th>Business</th>
+                                    <th>Contact</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="shopkeepersTable">
+
+                                <tr>
+                                    <td colspan="5">
+                                        Loading shopkeeper records...
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 MARKETPLACE CONTROL
+            ====================================== -->
+
+            <section class="admin-section" id="marketplace">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">04 / MARKETPLACE ENGINE</span>
+
+                        <h2>Marketplace <span>Control</span></h2>
+
+                        <p>Manage products, fabric categories and marketplace activity.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>Marketplace Inventory</h3>
+
+                        <span class="panel-badge">PRODUCT CONTROL</span>
+
+                    </div>
+
+
+                    <div class="table-responsive">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Stock</th>
+                                    <th>Status</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="marketplaceTable">
+
+                                <tr>
+                                    <td colspan="5">
+                                        Loading marketplace data...
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 ORDER INTELLIGENCE
+            ====================================== -->
+
+            <section class="admin-section" id="orders">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">05 / ORDER NETWORK</span>
+
+                        <h2>Order <span>Intelligence</span></h2>
+
+                        <p>Monitor orders across the TEXORA ecosystem.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>All Customer Orders</h3>
+
+                        <span class="panel-badge">ORDER TRACKING</span>
+
+                    </div>
+
+
+                    <div class="table-responsive">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Product</th>
+                                    <th>Amount</th>
+                                    <th>Order Date</th>
+                                    <th>Status</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="ordersTable">
+
+                                <tr>
+                                    <td colspan="6">
+                                        Loading order records...
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 PRODUCTION MONITORING
+            ====================================== -->
+
+            <section class="admin-section" id="production">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">06 / FACTORY NETWORK</span>
+
+                        <h2>Production <span>Monitoring</span></h2>
+
+                        <p>Monitor fabric cutting, stitching and production progress.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>Production Operations</h3>
+
+                        <span class="panel-badge">FACTORY CONTROL</span>
+
+                    </div>
+
+
+                    <div class="production-grid" id="productionGrid">
+
+                        <div class="empty-state">
+
+                            <i class="fa-solid fa-industry"></i>
+
+                            <p>Production records will appear here.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 FINANCIAL INTELLIGENCE
+            ====================================== -->
+
+            <section class="admin-section" id="finance">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">07 / FINANCIAL NETWORK</span>
+
+                        <h2>Financial <span>Intelligence</span></h2>
+
+                        <p>Monitor recorded revenue and transaction activity.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>Financial Transactions</h3>
+
+                        <span class="panel-badge">FINANCE CONTROL</span>
+
+                    </div>
+
+
+                    <div class="table-responsive">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+                                    <th>Transaction ID</th>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Amount</th>
+                                    <th>Payment Status</th>
+                                    <th>Date</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="financeTable">
+
+                                <tr>
+                                    <td colspan="6">
+                                        No financial records loaded.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 SYSTEM ANALYTICS
+            ====================================== -->
+
+            <section class="admin-section" id="analytics">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">08 / SYSTEM PERFORMANCE</span>
+
+                        <h2>System <span>Analytics</span></h2>
+
+                        <p>View platform activity and operational performance.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-grid">
+
+                    <div class="management-panel">
+
+                        <div class="panel-header">
+
+                            <h3>Platform Activity</h3>
+
+                            <span class="panel-badge">LIVE ANALYTICS</span>
+
+                        </div>
+
+                        <div id="activityChart" class="chart-container">
+
+                            <div class="empty-state">
+                                <i class="fa-solid fa-chart-line"></i>
+                                <p>Analytics will appear when data is connected.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="management-panel">
+
+                        <div class="panel-header">
+
+                            <h3>System Performance</h3>
+
+                            <span class="panel-badge">SYSTEM HEALTH</span>
+
+                        </div>
+
+                        <div id="systemHealth" class="system-health">
+
+                            <div class="health-item">
+                                <span>Database</span>
+                                <strong id="databaseStatus">Checking</strong>
+                            </div>
+
+                            <div class="health-item">
+                                <span>Authentication</span>
+                                <strong id="authStatus">Checking</strong>
+                            </div>
+
+                            <div class="health-item">
+                                <span>Marketplace</span>
+                                <strong id="marketplaceStatus">Checking</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 NOTIFICATIONS
+            ====================================== -->
+
+            <section class="admin-section" id="notifications">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">09 / ALERT CENTER</span>
+
+                        <h2>Notifications <span>Center</span></h2>
+
+                        <p>Important platform alerts and system updates.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>System Notifications</h3>
+
+                        <span class="panel-badge">ALERT NETWORK</span>
+
+                    </div>
+
+
+                    <div id="notificationsList" class="notification-list">
+
+                        <div class="empty-state">
+
+                            <i class="fa-solid fa-bell"></i>
+
+                            <p>No new notifications.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 ADMIN SETTINGS
+            ====================================== -->
+
+            <section class="admin-section" id="settings">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">10 / CONFIGURATION</span>
+
+                        <h2>Admin <span>Settings</span></h2>
+
+                        <p>Manage administrative preferences and security.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="management-panel">
+
+                    <div class="panel-header">
+
+                        <h3>System Configuration</h3>
+
+                        <span class="panel-badge">ADMIN CONTROL</span>
+
+                    </div>
+
+
+                    <div class="settings-content">
+
+                        <div class="settings-item">
+
+                            <div>
+                                <strong>Admin Profile</strong>
+                                <small>Manage administrator account details.</small>
+                            </div>
+
+                            <button type="button" class="settings-button">
+                                Manage Profile
+                            </button>
+
+                        </div>
+
+
+                        <div class="settings-item">
+
+                            <div>
+                                <strong>Security Center</strong>
+                                <small>Review account security settings.</small>
+                            </div>
+
+                            <button type="button" class="settings-button">
+                                Security Settings
+                            </button>
+
+                        </div>
+
+
+                        <div class="settings-item">
+
+                            <div>
+                                <strong>System Information</strong>
+                                <small>TEXORA ecosystem configuration.</small>
+                            </div>
+
+                            <span class="panel-badge">VERSION 2050</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 FOOTER
+            ====================================== -->
+
+            <footer class="dashboard-footer">
+
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="footer-logo-area logo-area">
+
+                        <span class="logo-symbol">
+
+                            <i class="fa-solid fa-shirt"></i>
+
+                        </span>
+
+
+                        <span class="logo-text">
+
+                            <h1>TEXORA <span></span></h1>
+
+                            <p>BEYOND FABRIC. BEYOND IMAGINATION.</p>
+
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+
+                <div class="footer-system">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    ADMIN INTELLIGENCE SYSTEM
+
+                </div>
+
+
+                <div class="footer-bottom">
+
+                    <span>
+                        © 2050 TEXORA. ALL RIGHTS RESERVED.
+                    </span>
+
+                    <span>
+                        POWERED BY TEXTILE INTELLIGENCE
+                    </span>
+
+                </div>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

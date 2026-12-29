@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ETHER 2050 | TEXORA Intelligence</title>
+
+    <meta name="description"
+        content="ETHER 2050 — TEXORA's intelligent AI command center for fabrics, design, tailoring and marketplace intelligence.">
+
+    <meta name="theme-color" content="#39294F">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- TEXORA GLOBAL CSS -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- ETHER PAGE CSS -->
+    <link rel="stylesheet" href="stylesheet/ether.css">
+    <link rel="stylesheet" href="stylesheet/ether-global.css">
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         TEXORA HUD BACKGROUND
+    ========================================== -->
+
+    <div class="hud-background" aria-hidden="true">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+
+        <div class="hud-glow glow-two"></div>
+
+    </div>
+
+
+    <!-- =========================================
+         ANNOUNCEMENT BAR
+    ========================================== -->
+
+    <div class="announcement-bar">
+
+        <span class="status-dot"></span>
+
+        <p>
+            TEXORA INTELLIGENCE SYSTEM
+            <span>|</span>
+            THE FUTURE OF TEXTILE IS HERE
+        </p>
+
+        <span class="system-version">SYSTEM 2050.01</span>
+
+    </div>
+
+
+    <!-- =========================================
+         MAIN HEADER
+    ========================================== -->
+
+    <header class="main-header">
+
+        <div class="logo-area">
+
+            <div class="logo-symbol">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div class="logo-text">
+                <h1>TEXORA<span></span></h1>
+                <p>BEYOND FABRIC</p>
+            </div>
+
+        </div>
+
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="shop.html">Explore Fabrics</a>
+
+            <a href="ai-designer.html">AI Studio</a>
+
+            <a href="tailoring.html">Smart Tailoring</a>
+
+            <a href="ecosystem.html">Ecosystem</a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button class="icon-button"
+                type="button"
+                aria-label="Search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+
+            <a href="my-account.html" class="dashboard-button">
+
+                <i class="fa-regular fa-user"></i>
+
+                <span>My Space</span>
+
+            </a>
+
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         ETHER INTELLIGENCE DASHBOARD
+    ========================================== -->
+
+    <main class="ether-page">
+
+        <div class="ether-app">
+
+
+            <!-- ETHER HEADER -->
+
+            <header class="ether-header">
+
+                <div class="ether-brand">
+
+                    <div class="ether-brand-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <div>
+                        <h2>ETHER <span>2050</span></h2>
+                        <p>INTELLIGENCE COMMAND CENTER</p>
+                    </div>
+
+                </div>
+
+
+                <div class="ether-system-status">
+
+                    <span class="status-dot"></span>
+
+                    <span>ETHER SYSTEM ONLINE</span>
+
+                </div>
+
+
+                <div class="ether-header-actions">
+
+                    <button
+                        type="button"
+                        id="notificationButton"
+                        class="ether-icon-button"
+                        aria-label="Notifications">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </button>
+
+
+                    <a href="my-account.html" class="ether-profile">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <span>My Profile</span>
+
+                    </a>
+
+                </div>
+
+            </header>
+
+
+            <!-- ETHER MAIN LAYOUT -->
+
+            <div class="ether-main">
+
+
+                <!-- LEFT SIDEBAR -->
+
+                <aside class="ether-sidebar">
+
+                    <div class="sidebar-heading">
+                        <span>INTELLIGENCE MENU</span>
+                    </div>
+
+
+                    <nav class="ether-navigation">
+
+                        <button
+                            type="button"
+                            class="ether-nav-item active"
+                            data-section="overview">
+
+                            <i class="fa-solid fa-border-all"></i>
+
+                            <span>Overview</span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="ether-nav-item"
+                            data-section="fabric">
+
+                            <i class="fa-solid fa-layer-group"></i>
+
+                            <span>Fabric Intelligence</span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="ether-nav-item"
+                            data-section="design">
+
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                            <span>Design Intelligence</span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="ether-nav-item"
+                            data-section="tailoring">
+
+                            <i class="fa-solid fa-scissors"></i>
+
+                            <span>Tailoring Intelligence</span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="ether-nav-item"
+                            data-section="orders">
+
+                            <i class="fa-solid fa-box"></i>
+
+                            <span>Order Intelligence</span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="ether-nav-item"
+                            data-section="inventory">
+
+                            <i class="fa-solid fa-warehouse"></i>
+
+                            <span>Inventory Intelligence</span>
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="ether-nav-item"
+                            data-section="trends">
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                            <span>Fashion Trends</span>
+
+                        </button>
+
+                    </nav>
+
+
+                    <div class="sidebar-engine">
+
+                        <div class="engine-icon">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+
+                        <div>
+                            <h4>ETHER CORE</h4>
+                            <p>Neural Engine Active</p>
+                        </div>
+
+                        <span class="status-dot"></span>
+
+                    </div>
+
+
+                    <a href="index.html" class="ether-back-home">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        <span>Back to TEXORA</span>
+
+                    </a>
+
+                </aside>
+
+
+                <!-- CENTRAL WORKSPACE -->
+
+                <section class="ether-workspace">
+
+
+                    <!-- WORKSPACE HEADING -->
+
+                    <div class="workspace-heading">
+
+                        <div>
+
+                            <span class="ether-eyebrow">
+                                TEXORA ARTIFICIAL INTELLIGENCE
+                            </span>
+
+                            <h1>
+                                Intelligence <span>Workspace</span>
+                            </h1>
+
+                            <p>
+                                Your intelligent assistant for the future of textile.
+                            </p>
+
+                        </div>
+
+
+                        <div class="workspace-time">
+
+                            <span id="systemTime">--:--:--</span>
+
+                            <span id="systemDate">Loading date...</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ETHER CORE PANEL -->
+
+                    <section class="ether-core-panel">
+
+                        <div class="ether-core-visual">
+
+                            <div class="core-ring ring-one"></div>
+
+                            <div class="core-ring ring-two"></div>
+
+                            <div class="core-ring ring-three"></div>
+
+                            <div class="core-center">
+
+                                <i class="fa-solid fa-brain"></i>
+
+                            </div>
+
+                            <span class="core-orbit orbit-one"></span>
+
+                            <span class="core-orbit orbit-two"></span>
+
+                        </div>
+
+
+                        <div class="ether-core-information">
+
+                            <span class="ether-eyebrow">
+                                YOUR INTELLIGENT COMPANION
+                            </span>
+
+                            <h2 id="etherGreeting">
+                                Welcome to ETHER 2050
+                            </h2>
+
+                            <p>
+                                I am ETHER, the intelligence system of TEXORA.
+                                I can help you explore fabrics, understand designs,
+                                calculate fabric requirements and navigate the
+                                TEXORA ecosystem.
+                            </p>
+
+
+                            <div class="core-information-status">
+
+                                <span>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <strong id="coreStatus">
+                                        CORE ACTIVE
+                                    </strong>
+
+                                </span>
+
+
+                                <span>
+
+                                    <i class="fa-solid fa-link"></i>
+
+                                    <strong id="connectionStatus">
+                                        CHECKING CONNECTION
+                                    </strong>
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- INTELLIGENCE MODULES -->
+
+                    <section class="intelligence-section">
+
+                        <div class="section-heading">
+
+                            <div>
+
+                                <span class="ether-eyebrow">
+                                    EXPLORE CAPABILITIES
+                                </span>
+
+                                <h2>Intelligence Modules</h2>
+
+                            </div>
+
+                            <span class="module-count">
+                                07 MODULES
+                            </span>
+
+                        </div>
+
+
+                        <div class="intelligence-grid">
+
+
+                            <button
+                                type="button"
+                                class="module-card"
+                                data-prompt="Help me explore TEXORA fabric collections and understand different fabric categories.">
+
+                                <span class="module-icon">
+                                    <i class="fa-solid fa-layer-group"></i>
+                                </span>
+
+                                <strong>Fabric Intelligence</strong>
+
+                                <small>Explore fabric collections</small>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square module-arrow"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="module-card"
+                                data-prompt="Help me create a Pakistani fashion suit design using TEXORA AI Designer.">
+
+                                <span class="module-icon">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                </span>
+
+                                <strong>Design Intelligence</strong>
+
+                                <small>Discover creative designs</small>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square module-arrow"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="module-card"
+                                data-prompt="Help me understand fabric calculations, cutting, stitching and tailoring production.">
+
+                                <span class="module-icon">
+                                    <i class="fa-solid fa-scissors"></i>
+                                </span>
+
+                                <strong>Tailoring Intelligence</strong>
+
+                                <small>Smart stitching workflow</small>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square module-arrow"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="module-card"
+                                data-prompt="Explain how TEXORA customer orders and order tracking work.">
+
+                                <span class="module-icon">
+                                    <i class="fa-solid fa-box-open"></i>
+                                </span>
+
+                                <strong>Order Intelligence</strong>
+
+                                <small>Orders and tracking</small>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square module-arrow"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="module-card"
+                                data-prompt="Help me understand fabric inventory, stock management and marketplace updates.">
+
+                                <span class="module-icon">
+                                    <i class="fa-solid fa-warehouse"></i>
+                                </span>
+
+                                <strong>Inventory Intelligence</strong>
+
+                                <small>Stock and availability</small>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square module-arrow"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="module-card"
+                                data-prompt="Tell me about Pakistani fashion trends, fabric trends and future textile innovation.">
+
+                                <span class="module-icon">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                </span>
+
+                                <strong>Fashion Intelligence</strong>
+
+                                <small>Trends and insights</small>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square module-arrow"></i>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="module-card"
+                                data-prompt="Explain the TEXORA 2050 ecosystem and how customers, shopkeepers, tailors and administrators connect.">
+
+                                <span class="module-icon">
+                                    <i class="fa-solid fa-network-wired"></i>
+                                </span>
+
+                                <strong>Ecosystem Intelligence</strong>
+
+                                <small>Connected textile platform</small>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square module-arrow"></i>
+
+                            </button>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- ETHER DASHBOARD CHAT -->
+
+                    <section class="ether-chat-panel" id="etherChatPanel">
+
+                        <div class="chat-heading">
+
+                            <div class="chat-avatar">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+
+                            <div>
+
+                                <h2>Talk to ETHER</h2>
+
+                                <p>
+                                    Ask anything about TEXORA 2050
+                                </p>
+
+                            </div>
+
+                            <span class="chat-online">
+
+                                <span class="status-dot"></span>
+
+                                ONLINE
+
+                            </span>
+
+                        </div>
+
+
+                        <div
+                            class="chat-messages"
+                            id="chatMessages"
+                            aria-live="polite"
+                            aria-relevant="additions">
+
+                            <div class="ether-message">
+
+                                <div class="message-avatar">
+                                    <i class="fa-solid fa-brain"></i>
+                                </div>
+
+                                <div class="message-content">
+
+                                    <strong>ETHER</strong>
+
+                                    <p>
+                                        Hello! I am ETHER 2050.
+                                        How can I help you explore the TEXORA universe today?
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- QUICK PROMPTS -->
+
+                        <div class="quick-prompts">
+
+                            <button
+                                type="button"
+                                class="quick-prompt"
+                                data-prompt="Recommend fabrics for Pakistani summer weather.">
+
+                                Explore fabrics
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-prompt"
+                                data-prompt="Calculate how many complete suits can be stitched from 9 meters of fabric.">
+
+                                Calculate suit fabric
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-prompt"
+                                data-prompt="Help me create a beautiful Pakistani fashion suit design.">
+
+                                Create a design
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- CHAT FORM -->
+
+                        <form id="etherChatForm" class="ether-chat-form">
+
+                            <button
+                                type="button"
+                                id="voiceButton"
+                                class="chat-action-button"
+                                aria-label="Voice input">
+
+                                <i class="fa-solid fa-microphone"></i>
+
+                            </button>
+
+
+                            <input
+                                type="text"
+                                id="etherInput"
+                                placeholder="Ask ETHER anything..."
+                                autocomplete="off"
+                                required>
+
+
+                            <button
+                                type="submit"
+                                id="sendButton"
+                                class="chat-send-button"
+                                aria-label="Send message">
+
+                                <i class="fa-solid fa-paper-plane"></i>
+
+                            </button>
+
+                        </form>
+
+
+                        <p class="chat-disclaimer">
+                            ETHER 2050 AI ASSISTANCE SYSTEM
+                        </p>
+
+                    </section>
+
+                </section>
+
+
+                <!-- RIGHT INFORMATION PANEL -->
+
+                <aside class="ether-right-panel">
+
+
+                    <!-- FABRIC DATABASE -->
+
+                    <section class="right-panel-card">
+
+                        <div class="right-card-heading">
+
+                            <span class="right-card-icon">
+                                <i class="fa-solid fa-database"></i>
+                            </span>
+
+                            <div>
+
+                                <h3>Fabric Database</h3>
+
+                                <p>Marketplace collection</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="database-count">
+
+                            <strong id="fabricDatabaseCount">500</strong>
+
+                            <span>FABRICS</span>
+
+                        </div>
+
+
+                        <a href="shop.html" class="right-panel-link">
+
+                            Explore Collection
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </section>
+
+
+                    <!-- FABRIC CALCULATOR -->
+
+                    <section class="right-panel-card calculator-card">
+
+                        <div class="right-card-heading">
+
+                            <span class="right-card-icon">
+                                <i class="fa-solid fa-calculator"></i>
+                            </span>
+
+                            <div>
+
+                                <h3>Smart Calculator</h3>
+
+                                <p>Suit fabric estimation</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <label for="fabricMeters">
+                            Available Fabric (Meters)
+                        </label>
+
+
+                        <input
+                            type="number"
+                            id="fabricMeters"
+                            min="0.5"
+                            step="0.5"
+                            placeholder="Example: 9">
+
+
+                        <button
+                            type="button"
+                            id="calculateSuitButton"
+                            class="calculate-button">
+
+                            <i class="fa-solid fa-calculator"></i>
+
+                            Calculate Suits
+
+                        </button>
+
+
+                        <div
+                            class="calculator-result"
+                            id="calculatorResult"
+                            aria-live="polite">
+
+                            <span>ESTIMATED SUITS</span>
+
+                            <strong>--</strong>
+
+                            <small>Based on 4.5 meters per suit</small>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- SYSTEM CAPABILITIES -->
+
+                    <section class="right-panel-card capabilities-card">
+
+                        <div class="right-card-heading">
+
+                            <span class="right-card-icon">
+                                <i class="fa-solid fa-microchip"></i>
+                            </span>
+
+                            <div>
+
+                                <h3>System Capabilities</h3>
+
+                                <p>Intelligence services</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="capability-item">
+
+                            <span>Fabric Intelligence</span>
+
+                            <span class="capability-active">
+                                <i class="fa-solid fa-circle-check"></i>
+                                ACTIVE
+                            </span>
+
+                        </div>
+
+
+                        <div class="capability-item">
+
+                            <span>Design Intelligence</span>
+
+                            <span class="capability-active">
+                                <i class="fa-solid fa-circle-check"></i>
+                                ACTIVE
+                            </span>
+
+                        </div>
+
+
+                        <div class="capability-item">
+
+                            <span>Tailoring System</span>
+
+                            <span class="capability-active">
+                                <i class="fa-solid fa-circle-check"></i>
+                                ACTIVE
+                            </span>
+
+                        </div>
+
+
+                        <div class="capability-item">
+
+                            <span>AI Chat Engine</span>
+
+                            <span class="capability-checking"
+                                id="aiChatCapability">
+
+                                <i class="fa-solid fa-circle-notch"></i>
+                                CHECKING
+
+                            </span>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- SYSTEM INFORMATION -->
+
+                    <section class="right-panel-card system-card">
+
+                        <span class="ether-eyebrow">
+                            SYSTEM INFORMATION
+                        </span>
+
+                        <h3>ETHER 2050</h3>
+
+                        <p>
+                            Intelligent Textile Operating System
+                        </p>
+
+
+                        <div class="system-version-info">
+
+                            <span>VERSION</span>
+
+                            <strong>2050.01</strong>
+
+                        </div>
+
+
+                        <div class="system-version-info">
+
+                            <span>PLATFORM</span>
+
+                            <strong>TEXORA</strong>
+
+                        </div>
+
+                    </section>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         TEXORA FOOTER
+    ========================================== -->
+
+    <footer class="main-footer">
+
+        <div class="footer-brand">
+
+            <h2>TEXORA<span></span></h2>
+
+            <p>Beyond Fabric. Beyond Imagination.</p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 TEXORA 2050. All Rights Reserved.</p>
+
+            <span>THE FUTURE OF FABRIC</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         JAVASCRIPT LIBRARIES
+    ========================================== -->
+
+    <!-- SUPABASE CLIENT -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+    <!-- TEXORA GLOBAL SCRIPT -->
+    <script src="js/app.js" defer></script>
+
+
+    <!-- ETHER FLOATING ASSISTANT -->
+    <!-- This script creates its own interface automatically. -->
+    <script src="js/ether-global.js" defer></script>
+
+
+    <!-- ETHER DASHBOARD ENGINE -->
+    <script src="js/ether.js" defer></script>
+
+</body>
+
+</html>

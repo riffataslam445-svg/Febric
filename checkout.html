@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TEXORA 2050 | Secure Checkout</title>
+
+    <meta name="description"
+        content="Complete your TEXORA 2050 fabric order with secure checkout and Cash on Delivery.">
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- GLOBAL CSS -->
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <link rel="stylesheet" href="stylesheet/hud.css">
+    <link rel="stylesheet" href="stylesheet/texora-global.css">
+
+    <!-- CHECKOUT CSS -->
+    <link rel="stylesheet" href="stylesheet/checkout.css">
+
+    <!-- ETHER CSS -->
+    <link rel="stylesheet" href="stylesheet/ether-global.css">
+
+</head>
+
+<body>
+
+    <!-- HUD BACKGROUND -->
+
+    <div class="hud-background" aria-hidden="true">
+
+        <div class="hud-grid"></div>
+
+        <div class="hud-glow glow-one"></div>
+
+        <div class="hud-glow glow-two"></div>
+
+    </div>
+
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+
+        <span class="status-dot"></span>
+
+        <p>
+            TEXORA INTELLIGENCE SYSTEM
+            <span>|</span>
+            THE FUTURE OF TEXTILE IS HERE
+        </p>
+
+        <span class="system-version">SYSTEM 2050.01</span>
+
+    </div>
+
+
+    <!-- MAIN HEADER -->
+
+    <header class="main-header">
+
+        <div class="logo-area">
+
+            <div class="logo-symbol">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div class="logo-text">
+
+                <h1>TEXORA<span></span></h1>
+
+                <p>BEYOND FABRIC</p>
+
+            </div>
+
+        </div>
+
+
+        <nav class="navigation" id="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="shop.html">Explore Fabrics</a>
+
+            <a href="ai-designer.html">AI Studio</a>
+
+            <a href="tailoring.html">Smart Tailoring</a>
+
+            <a href="ecosystem.html">Ecosystem</a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button class="icon-button" type="button"
+                aria-label="Search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+            <a href="my-account.html" class="dashboard-button">
+
+                <i class="fa-regular fa-user"></i>
+
+                <span>My Space</span>
+
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                type="button" aria-label="Open navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- CHECKOUT PAGE -->
+
+    <main class="checkout-page">
+
+        <header class="checkout-heading">
+
+            <span>TEXORA / SECURE ORDER PROCESS</span>
+
+            <h1>Complete Your Order</h1>
+
+            <p>
+                Share your delivery details to continue.
+            </p>
+
+        </header>
+
+
+        <div class="checkout-layout">
+
+
+            <!-- CUSTOMER INFORMATION -->
+
+            <section class="checkout-form-section">
+
+                <h2>
+                    <i class="fa-solid fa-user"></i>
+                    Customer Information
+                </h2>
+
+
+                <form id="checkoutForm">
+
+                    <div class="form-group">
+
+                        <label for="customerName">
+                            Full Name *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            name="customerName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="customerPhone">
+                                Phone Number *
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="customerPhone"
+                                name="customerPhone"
+                                placeholder="03XXXXXXXXX"
+                                pattern="03[0-9]{9}"
+                                maxlength="11"
+                                autocomplete="tel"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="customerEmail">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="customerEmail"
+                                name="customerEmail"
+                                placeholder="example@email.com"
+                                autocomplete="email"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerAddress">
+                            Complete Delivery Address *
+                        </label>
+
+                        <textarea
+                            id="customerAddress"
+                            name="customerAddress"
+                            placeholder="House number, street, area..."
+                            rows="3"
+                            maxlength="500"
+                            autocomplete="street-address"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="customerCity">
+                                City *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="customerCity"
+                                name="customerCity"
+                                placeholder="Enter your city"
+                                maxlength="100"
+                                autocomplete="address-level2"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="customerPostal">
+                                Postal Code
+                            </label>
+
+                            <input
+                                type="text"
+                                id="customerPostal"
+                                name="customerPostal"
+                                placeholder="Postal code"
+                                maxlength="15"
+                                autocomplete="postal-code"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="orderNotes">
+                            Additional Instructions
+                        </label>
+
+                        <textarea
+                            id="orderNotes"
+                            name="orderNotes"
+                            placeholder="Any special delivery instructions..."
+                            rows="3"
+                            maxlength="500"
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- PAYMENT METHOD -->
+
+                    <h2 class="payment-heading">
+
+                        <i class="fa-solid fa-wallet"></i>
+
+                        Payment Method
+
+                    </h2>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Cash on Delivery"
+                            checked
+                        >
+
+                        <span>
+
+                            <strong>Cash on Delivery</strong>
+
+                            <small>
+                                Pay when your order arrives.
+                            </small>
+
+                        </span>
+
+                        <i class="fa-solid fa-truck"></i>
+
+                    </label>
+
+
+                    <!-- ORDER STATUS -->
+
+                    <div id="checkoutMessage"
+                        class="checkout-message"
+                        role="status"
+                        aria-live="polite">
+                    </div>
+
+
+                    <!-- CONFIRM ORDER -->
+
+                    <button
+                        type="submit"
+                        class="place-order-btn"
+                        id="placeOrderBtn"
+                    >
+
+                        Confirm My Order
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- ORDER SUMMARY -->
+
+            <aside class="checkout-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="checkoutItems"></div>
+
+
+                <div class="checkout-total-row">
+
+                    <span>Total Meters</span>
+
+                    <strong id="checkoutMeters">0</strong>
+
+                </div>
+
+
+                <div class="checkout-total-row final-total">
+
+                    <span>Order Total</span>
+
+                    <strong id="checkoutTotal">Rs. 0</strong>
+
+                </div>
+
+
+                <div class="checkout-security">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span>
+                        TEXORA Secure Order Processing
+                    </span>
+
+                </div>
+
+
+                <a href="cart.html" class="back-cart">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Return to Cart
+
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="footer-brand">
+
+            <h2>TEXORA<span></span></h2>
+
+            <p>Beyond Fabric. Beyond Imagination.</p>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 TEXORA 2050. All Rights Reserved.
+            </p>
+
+            <span>THE FUTURE OF FABRIC</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- GLOBAL JAVASCRIPT -->
+
+    <script src="js/app.js" defer></script>
+
+    <script src="js/ether-global.js" defer></script>
+
+    <!-- CHECKOUT JAVASCRIPT -->
+
+    <script src="js/checkout.js" defer></script>
+
+</body>
+
+</html>
