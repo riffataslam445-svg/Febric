@@ -72,96 +72,56 @@
     }
 
 
-    /* =========================================
-       04. MAIN AUTHENTICATION ENGINE
-    ========================================= */
+// =========================================
+// AUTHENTICATION CHECK
+// =========================================
 
-    async function initialize() {
+const { data, error } =
+    await supabaseClient.auth.getSession();
 
-        try {
-
-            showMessage("Connecting to TEXORA Identity System...");
-
-            initializeSupabase();
+if (error) throw error;
 
 
-            const { data, error } =
-                await supabaseClient.auth.getSession();
+// USER NOT LOGGED IN
+if (!data.session) {
+
+    window.location.replace("login.html");
+    return;
+
+}
 
 
-            if (error) {
-                throw error;
-            }
+const user = data.session.user;
 
 
-            if (!data.session) {
+// EMAIL NOT VERIFIED
+if (!user.email_confirmed_at) {
 
-                window.location.href = "login.html";
+    window.location.replace("verify-otp.html");
+    return;
 
-                return;
-
-            }
-
-
-            const user = data.session.user;
+}
 
 
-            /* SECURITY VERIFICATION */
+// IDENTITY VERIFICATION
+const orbital =
+    sessionStorage.getItem("texoraOrbitalVerified") === "true";
 
-            const orbital =
-                sessionStorage.getItem(
-                    "texoraOrbitalVerified"
-                ) === "true";
-
-            const matrix =
-                sessionStorage.getItem(
-                    "texoraMatrixVerified"
-                ) === "true";
+const matrix =
+    sessionStorage.getItem("texoraMatrixVerified") === "true";
 
 
-            if (!orbital || !matrix) {
+if (!orbital || !matrix) {
 
-                window.location.href =
-                    "verify-identity.html";
+    window.location.replace("verify-identity.html");
+    return;
 
-                return;
-
-            }
+}
 
 
-            /* LOAD ACCOUNT DATA */
-
-            await loadProfile(user);
-
-            await loadOrders(user);
-
-
-            showMessage("TEXORA Identity System Active.");
-
-            console.log(
-                "TEXORA 2050 — Account System Activated"
-            );
-
-            console.log("Authenticated User:", user.id);
-
-        }
-
-        catch (error) {
-
-            console.error(
-                "TEXORA ACCOUNT ERROR:",
-                error
-            );
-
-            showMessage(
-                "ACCOUNT ERROR: " +
-                (error.message || "Unable to load account.")
-            );
-
-        }
-
-    }
-
+// ALL CHECKS PASSED
+await loadProfile(user);
+await loadOrders(user);
 
     /* =========================================
        05. LOAD USER PROFILE
