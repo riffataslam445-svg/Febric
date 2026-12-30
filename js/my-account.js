@@ -72,215 +72,83 @@
     }
 
 
-// =========================================
-// AUTHENTICATION CHECK
-// =========================================
+async function initialize() {
 
-const { data, error } =
-    await supabaseClient.auth.getSession();
+    try {
 
-if (error) throw error;
+        showMessage("Connecting to TEXORA Identity System...");
 
+        initializeSupabase();
 
-// USER NOT LOGGED IN
-if (!data.session) {
+        // =========================================
+        // AUTHENTICATION CHECK
+        // =========================================
 
-    window.location.replace("login.html");
-    return;
+        const { data, error } =
+            await supabaseClient.auth.getSession();
 
-}
-
-
-const user = data.session.user;
+        if (error) throw error;
 
 
-// EMAIL NOT VERIFIED
-if (!user.email_confirmed_at) {
+        // USER NOT LOGGED IN
+        if (!data.session) {
 
-    window.location.replace("verify-otp.html");
-    return;
-
-}
-
-
-// IDENTITY VERIFICATION
-const orbital =
-    sessionStorage.getItem("texoraOrbitalVerified") === "true";
-
-const matrix =
-    sessionStorage.getItem("texoraMatrixVerified") === "true";
-
-
-if (!orbital || !matrix) {
-
-    window.location.replace("verify-identity.html");
-    return;
-
-}
-
-
-// ALL CHECKS PASSED
-await loadProfile(user);
-await loadOrders(user);
-
-    /* =========================================
-       05. LOAD USER PROFILE
-    ========================================= */
-
-    async function loadProfile(user) {
-
-        let profile = null;
-
-
-        try {
-
-            const { data, error } =
-                await supabaseClient
-                    .from("profiles")
-                    .select("*")
-                    .eq("id", user.id)
-                    .maybeSingle();
-
-
-            if (error) {
-                throw error;
-            }
-
-            profile = data;
-
-        }
-
-        catch (error) {
-
-            console.error(
-                "PROFILE DATABASE ERROR:",
-                error
-            );
-
-            showMessage(
-                "Profile database issue: " + error.message
-            );
+            window.location.replace("login.html");
+            return;
 
         }
 
 
-        /* USER INFORMATION */
-
-        const name =
-            profile?.full_name ||
-            user.user_metadata?.full_name ||
-            "TEXORA Member";
+        const user = data.session.user;
 
 
-        const email =
-            user.email || "Not available";
+        // EMAIL NOT VERIFIED
+        if (!user.email_confirmed_at) {
 
-
-        const phone =
-            profile?.phone ||
-            user.user_metadata?.phone ||
-            "Not provided";
-
-
-        setText("welcomeName", name);
-
-        setText("passportName", name);
-
-        setText("passportEmail", email);
-
-        setText("profileName", name);
-
-        setText("profileEmail", email);
-
-        setText("profilePhone", phone);
-
-
-        /* TEXORA DIGITAL ID */
-
-        let texoraID = profile?.texora_id;
-
-
-        if (!texoraID) {
-
-            const uniqueID =
-                window.crypto?.randomUUID
-                    ? crypto.randomUUID().replace(/-/g, "")
-                    : Date.now().toString(36) +
-                      Math.random().toString(36).substring(2);
-
-
-            texoraID =
-                "TXR-" +
-                uniqueID.substring(0, 10).toUpperCase();
+            window.location.replace("verify-otp.html");
+            return;
 
         }
 
 
-        setText("texoraID", texoraID);
+        // IDENTITY VERIFICATION
+        const orbital =
+            sessionStorage.getItem("texoraOrbitalVerified") === "true";
+
+        const matrix =
+            sessionStorage.getItem("texoraMatrixVerified") === "true";
 
 
-        /* MEMBERSHIP DATE */
+        if (!orbital || !matrix) {
 
-        const createdAt =
-            profile?.created_at ||
-            user.created_at;
-
-
-        if (createdAt) {
-
-            setText(
-                "memberSince",
-
-                new Date(createdAt).toLocaleDateString(
-                    "en-PK",
-                    {
-                        day: "2-digit",
-                        month: "short",
-                        year: "numeric"
-                    }
-                )
-            );
+            window.location.replace("verify-identity.html");
+            return;
 
         }
 
 
-        /* VERIFICATION STATUS */
+        // ALL CHECKS PASSED
+        await loadProfile(user);
+        await loadOrders(user);
 
-        setText("identityStatus", "VERIFIED");
+        showMessage("TEXORA Identity System Active.");
 
-
-        setText(
-            "emailVerified",
-
-            user.email_confirmed_at
-                ? "VERIFIED ✓"
-                : "PENDING"
-        );
+        console.log("TEXORA 2050 — Account System Activated");
+        console.log("Authenticated User:", user.id);
 
 
-        setText(
-            "orbitalVerified",
+    } catch (error) {
 
-            sessionStorage.getItem(
-                "texoraOrbitalVerified"
-            ) === "true"
-                ? "VERIFIED ✓"
-                : "PENDING"
-        );
+        console.error("TEXORA ACCOUNT ERROR:", error);
 
-
-        setText(
-            "matrixVerified",
-
-            sessionStorage.getItem(
-                "texoraMatrixVerified"
-            ) === "true"
-                ? "VERIFIED ✓"
-                : "PENDING"
+        showMessage(
+            "ACCOUNT ERROR: " +
+            (error.message || "Unable to load account.")
         );
 
     }
 
+}
 
     /* =========================================
        06. LOAD USER ORDERS
